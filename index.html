@@ -1876,7 +1876,7 @@
 <body>
 
 <!-- Etiqueta Global de Verificación de Despliegue (visible en Acceso Privado y Pantalla Principal) -->
-<div class="build-timestamp">Updated: 08:01 PM - 11/23/2026</div>
+<div class="build-timestamp">Updated: 09:35 AM - 12/01/2026</div>
 
 <!-- Pantalla de Usuario y Contraseña (Acceso Privado: R / D) con soporte completo para tecla Enter -->
 <div id="authOverlay" class="auth-overlay" onclick="handleAuthOverlayClick(event)">
@@ -1920,7 +1920,7 @@
       </div>
     </form>
     <div style="font-size: 10px; color: #64748b; font-family: monospace; margin-top: 2px;">
-      Updated: 08:01 PM - 11/23/2026
+      Updated: 09:35 AM - 12/01/2026
     </div>
   </div>
 </div>
@@ -2619,8 +2619,8 @@
   </div>
 </main>
 
-<script id="audioDataScript" src="audio-data.js?v=1795482094571"></script>
-<script id="audioDataEsScript" src="audio-data-es.js?v=1795482094571"></script>
+<script id="audioDataScript" src="audio-data.js?v=1796135738082"></script>
+<script id="audioDataEsScript" src="audio-data-es.js?v=1796135738082"></script>
 <script>
 // Autenticación Acceso Privado: R (Baerga), student (study) y admin (Santana) con soporte para Enter
 let currentInstance = 'R'; // 'R' or 'D' (where 'D' represents the 'student' instance)
@@ -2812,7 +2812,15 @@ function switchAppInstance(newInst) {
   updateInstanceUI();
   const quizzes = getAllQuizzes();
   const savedKey = currentInstance === 'D' ? 'rs_apps_active_quiz_id_D' : 'rs_apps_active_quiz_id_v3';
-  const preferredId = localStorage.getItem(savedKey) || (currentInstance === 'D' ? 'd_history_trivia_mc' : 'trapped_videogame_ch17_19');
+  if (currentInstance === 'D') {
+    try {
+      if (localStorage.getItem('rs_apps_default_d_quiz_ver') !== CURRENT_DEFAULT_D_QUIZ_ID) {
+        localStorage.setItem('rs_apps_default_d_quiz_ver', CURRENT_DEFAULT_D_QUIZ_ID);
+        localStorage.setItem(savedKey, CURRENT_DEFAULT_D_QUIZ_ID);
+      }
+    } catch (e) {}
+  }
+  const preferredId = localStorage.getItem(savedKey) || (currentInstance === 'D' ? CURRENT_DEFAULT_D_QUIZ_ID : 'trapped_videogame_ch17_19');
   const found = quizzes.find(q => q.id === preferredId) || quizzes[0];
   if (found) {
     activateQuizById(found.id, false);
@@ -13462,6 +13470,211 @@ const BUILT_IN_CH3_4_QUIZ = {
   "instance": "R"
 };
 
+const BUILT_IN_D2_QUIZ_MC = {
+  "id": "quiz_d_mc_history_2026_12_01",
+  "quizMode": "mc",
+  "title": "History 12/1 — Multiple Choice (5 Qs)",
+  "instance": "D",
+  "createdAt": "Dec 1, 2026",
+  "isDefault": true,
+  "questions": [
+    {
+      "type": "mc",
+      "sectionTitle": "Multiple Choice (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "Who wrote the Declaration of Independence?",
+      "options": [
+        "Thomas Jefferson",
+        "George Washington",
+        "Benjamin Franklin",
+        "John Adams"
+      ],
+      "correct": 0,
+      "hint": "He later became the 3rd President of the United States.",
+      "pageTitle": "Study Sheet — Question #1",
+      "pageExcerpt": "\"1. Who wrote the Declaration of Independence? — Thomas Jefferson.\""
+    },
+    {
+      "type": "mc",
+      "sectionTitle": "Multiple Choice (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What was the Trail of Tears?",
+      "options": [
+        "The forced relocation of Native Americans",
+        "A battle of the American Civil War",
+        "A wagon route used during the California Gold Rush",
+        "The first railroad to cross the United States"
+      ],
+      "correct": 0,
+      "hint": "Thousands of people from nations like the Cherokee were made to leave their homelands in the 1830s.",
+      "pageTitle": "Study Sheet — Question #2",
+      "pageExcerpt": "\"2. What was the Trail of Tears? — The forced relocation of Native Americans.\""
+    },
+    {
+      "type": "mc",
+      "sectionTitle": "Multiple Choice (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What conflict is sometimes referred to as the Forgotten War?",
+      "options": [
+        "The Korean War",
+        "The Vietnam War",
+        "World War I",
+        "The War of 1812"
+      ],
+      "correct": 0,
+      "hint": "It was fought from 1950 to 1953, between World War II and the Vietnam War.",
+      "pageTitle": "Study Sheet — Question #3",
+      "pageExcerpt": "\"3. What conflict is sometimes referred to as the Forgotten War? — The Korean War.\""
+    },
+    {
+      "type": "mc",
+      "sectionTitle": "Multiple Choice (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "Who famously said “Give me liberty, or give me death”?",
+      "options": [
+        "Patrick Henry",
+        "Paul Revere",
+        "Samuel Adams",
+        "Abraham Lincoln"
+      ],
+      "correct": 0,
+      "hint": "He said it in a speech in Virginia in 1775, just before the American Revolution.",
+      "pageTitle": "Study Sheet — Question #4",
+      "pageExcerpt": "\"4. Who famously said “Give me liberty, or give me death”? — Patrick Henry.\""
+    },
+    {
+      "type": "mc",
+      "sectionTitle": "Multiple Choice (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What invention is Thomas Edison famous for?",
+      "options": [
+        "The light bulb",
+        "The telephone",
+        "The airplane",
+        "The steam engine"
+      ],
+      "correct": 0,
+      "hint": "It lights up a room when you flip a switch.",
+      "pageTitle": "Study Sheet — Question #5",
+      "pageExcerpt": "\"5. What invention is Thomas Edison famous for? — The light bulb.\""
+    }
+  ],
+  "readerHtml": "<h2>Study Sheet — History (12/1/2026) — 5 Questions &amp; Answers</h2>\n<p>Review all 5 questions carefully before taking <strong>Section 1 (Multiple Choice)</strong> and <strong>Section 2 (Fill in the Blank)</strong>:</p>\n<hr style=\"border-color: rgba(56,189,248,0.25); margin: 10px 0;\" />\n<p><strong>1. Who wrote the Declaration of Independence?</strong><br/>\n✅ Answer: <strong>Thomas Jefferson</strong></p>\n<p><strong>2. What was the Trail of Tears?</strong><br/>\n✅ Answer: <strong>The forced relocation of Native Americans</strong></p>\n<p><strong>3. What conflict is sometimes referred to as the Forgotten War?</strong><br/>\n✅ Answer: <strong>The Korean War</strong></p>\n<p><strong>4. Who famously said “Give me liberty, or give me death”?</strong><br/>\n✅ Answer: <strong>Patrick Henry</strong></p>\n<p><strong>5. What invention is Thomas Edison famous for?</strong><br/>\n✅ Answer: <strong>The light bulb</strong></p>"
+};
+
+const BUILT_IN_D2_QUIZ_FIB = {
+  "id": "quiz_d_fib_history_2026_12_01",
+  "quizMode": "fib",
+  "title": "History 12/1 — Fill in the Blank (5 Qs)",
+  "instance": "D",
+  "createdAt": "Dec 1, 2026",
+  "isDefault": true,
+  "questions": [
+    {
+      "type": "fib",
+      "sectionTitle": "Fill in the Blank (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "Who wrote the Declaration of Independence?",
+      "blankPrompt": "________ wrote the Declaration of Independence.",
+      "answer": "Thomas Jefferson",
+      "acceptedAnswers": [
+        "thomas jefferson",
+        "jefferson"
+      ],
+      "hint": "Two words from your notebook: T _ _ _ _ _   J _ _ _ _ _ _ _ _.",
+      "pageTitle": "Study Sheet — Question #1",
+      "pageExcerpt": "\"1. Who wrote the Declaration of Independence? — Thomas Jefferson.\""
+    },
+    {
+      "type": "fib",
+      "sectionTitle": "Fill in the Blank (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What was the Trail of Tears?",
+      "blankPrompt": "The Trail of Tears was the forced ________ of Native Americans.",
+      "answer": "relocation",
+      "acceptedAnswers": [
+        "relocation",
+        "forced relocation",
+        "the forced relocation of native americans",
+        "relocation of native americans"
+      ],
+      "hint": "One word from your notebook starting with 'R' (10 letters): being made to move to a new place.",
+      "pageTitle": "Study Sheet — Question #2",
+      "pageExcerpt": "\"2. What was the Trail of Tears? — The forced relocation of Native Americans.\""
+    },
+    {
+      "type": "fib",
+      "sectionTitle": "Fill in the Blank (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What conflict is sometimes referred to as the Forgotten War?",
+      "blankPrompt": "________ is sometimes referred to as the Forgotten War.",
+      "answer": "The Korean War",
+      "acceptedAnswers": [
+        "the korean war",
+        "korean war",
+        "korea"
+      ],
+      "hint": "Three words from your notebook: The K _ _ _ _ _ War.",
+      "pageTitle": "Study Sheet — Question #3",
+      "pageExcerpt": "\"3. What conflict is sometimes referred to as the Forgotten War? — The Korean War.\""
+    },
+    {
+      "type": "fib",
+      "sectionTitle": "Fill in the Blank (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "Who famously said “Give me liberty, or give me death”?",
+      "blankPrompt": "________ famously said “Give me liberty, or give me death.”",
+      "answer": "Patrick Henry",
+      "acceptedAnswers": [
+        "patrick henry",
+        "henry"
+      ],
+      "hint": "Two words from your notebook: P _ _ _ _ _ _   H _ _ _ _.",
+      "pageTitle": "Study Sheet — Question #4",
+      "pageExcerpt": "\"4. Who famously said “Give me liberty, or give me death”? — Patrick Henry.\""
+    },
+    {
+      "type": "fib",
+      "sectionTitle": "Fill in the Blank (20.0 pts)",
+      "noSpelling": true,
+      "basePts": 20.0,
+      "q": "What invention is Thomas Edison famous for?",
+      "blankPrompt": "Thomas Edison is famous for inventing ________.",
+      "answer": "The light bulb",
+      "acceptedAnswers": [
+        "the light bulb",
+        "light bulb",
+        "lightbulb",
+        "the lightbulb",
+        "light bulbs"
+      ],
+      "hint": "Three words from your notebook: The l _ _ _ _   b _ _ _.",
+      "pageTitle": "Study Sheet — Question #5",
+      "pageExcerpt": "\"5. What invention is Thomas Edison famous for? — The light bulb.\""
+    }
+  ],
+  "readerHtml": "<h2>Study Sheet — History (12/1/2026) — 5 Questions &amp; Answers</h2>\n<p>Review all 5 questions carefully before taking <strong>Section 1 (Multiple Choice)</strong> and <strong>Section 2 (Fill in the Blank)</strong>:</p>\n<hr style=\"border-color: rgba(56,189,248,0.25); margin: 10px 0;\" />\n<p><strong>1. Who wrote the Declaration of Independence?</strong><br/>\n✅ Answer: <strong>Thomas Jefferson</strong></p>\n<p><strong>2. What was the Trail of Tears?</strong><br/>\n✅ Answer: <strong>The forced relocation of Native Americans</strong></p>\n<p><strong>3. What conflict is sometimes referred to as the Forgotten War?</strong><br/>\n✅ Answer: <strong>The Korean War</strong></p>\n<p><strong>4. Who famously said “Give me liberty, or give me death”?</strong><br/>\n✅ Answer: <strong>Patrick Henry</strong></p>\n<p><strong>5. What invention is Thomas Edison famous for?</strong><br/>\n✅ Answer: <strong>The light bulb</strong></p>"
+};
+
+const CURRENT_DEFAULT_D_QUIZ_ID = 'quiz_d_mc_history_2026_12_01';
+
+// A student quiz "set" is one Multiple Choice quiz plus its Fill in the Blank partner
+function getDQuizSetKey(q) {
+  const id = String((q && q.id) || '');
+  if (id.startsWith('d_history_trivia')) return 'd_history_trivia';
+  const m = id.match(/^quiz_d_(?:mc|fib)_(.+)$/);
+  return m ? m[1] : id;
+}
+
 const BUILT_IN_D_QUIZ_MC = {
   "id": "d_history_trivia_mc",
   "instance": "D",
@@ -13669,8 +13882,8 @@ function isCombinedDQuiz(q) {
 
 function getAllQuizzes() {
   if (currentInstance === 'D') {
-    const extraD = customQuizzes.filter(q => q && q.instance === 'D' && !['d_history_trivia_mc', 'd_history_trivia_fib', 'd_history_trivia_quiz1'].includes(q.id) && !isCombinedDQuiz(q));
-    return [BUILT_IN_D_QUIZ_MC, BUILT_IN_D_QUIZ_FIB, ...extraD];
+    const extraD = customQuizzes.filter(q => q && q.instance === 'D' && !['d_history_trivia_mc', 'd_history_trivia_fib', 'd_history_trivia_quiz1', BUILT_IN_D2_QUIZ_MC.id, BUILT_IN_D2_QUIZ_FIB.id].includes(q.id) && !isCombinedDQuiz(q));
+    return [BUILT_IN_D2_QUIZ_MC, BUILT_IN_D2_QUIZ_FIB, BUILT_IN_D_QUIZ_MC, BUILT_IN_D_QUIZ_FIB, ...extraD];
   }
   const defaultQuiz = {
     id: 'default_ch1',
@@ -13784,7 +13997,7 @@ async function fetchCloudQuizzesLibrary() {
 
       const lastSeenCloudUpdate = localStorage.getItem('rs_apps_cloud_updated_at') || '';
       const cloudActiveForInst = currentInstance === 'D'
-        ? (data.activeQuizIdD || 'd_history_trivia_mc')
+        ? (data.activeQuizIdD || CURRENT_DEFAULT_D_QUIZ_ID)
         : (data.activeQuizIdR || data.activeQuizId || 'trapped_invisible_invasion_ch1_2');
       if (data.updatedAt && data.updatedAt !== lastSeenCloudUpdate) {
         localStorage.setItem('rs_apps_cloud_updated_at', data.updatedAt);
@@ -13969,15 +14182,18 @@ function renderQuizTypeButtons() {
 
   if (currentInstance === 'D') {
     if (bar) bar.style.display = 'flex';
-    const all = getAllQuizzes();
+    const everyDQuiz = getAllQuizzes();
+    const activeSetKey = getDQuizSetKey(everyDQuiz.find(q => q.id === activeQuizId) || everyDQuiz[0]);
+    const sameSet = everyDQuiz.filter(q => getDQuizSetKey(q) === activeSetKey);
+    const all = sameSet.length >= 2 ? sameSet : everyDQuiz;
     all.forEach(q => {
       const isAct = (q.id === activeQuizId);
       const isFib = q.quizMode === 'fib' || (q.questions && q.questions[0] && q.questions[0].type === 'fib');
       const icon = isAct ? '✅' : (isFib ? '✍️' : '☑️');
       let labelText = q.title;
-      if (q.id === 'd_history_trivia_mc') {
+      if (q.id === 'd_history_trivia_mc' || q.id === BUILT_IN_D2_QUIZ_MC.id) {
         labelText = `Multiple Choice Quiz (${q.questions.length} Qs)`;
-      } else if (q.id === 'd_history_trivia_fib') {
+      } else if (q.id === 'd_history_trivia_fib' || q.id === BUILT_IN_D2_QUIZ_FIB.id) {
         labelText = `Fill in the Blank Quiz (${q.questions.length} Qs)`;
       }
 
@@ -14060,7 +14276,7 @@ function renderHeaderQuizSelector() {
     const opt = document.createElement('option');
     opt.value = q.id;
     const label = useBooks && q.title.indexOf(':') > 0 ? q.title.slice(q.title.indexOf(':') + 1).trim() : q.title;
-    opt.textContent = `📚 ${label} (${q.questions.length} Qs)`;
+    opt.textContent = /Qs\)\s*$/.test(label) ? `📚 ${label}` : `📚 ${label} (${q.questions.length} Qs)`;
     if (q.id === activeQuizId) opt.selected = true;
     sel.appendChild(opt);
   });
