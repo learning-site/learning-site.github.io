@@ -1252,13 +1252,13 @@
   @keyframes fbHeroJump { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
 
   .walking-bart .bart-body { transform-origin: 61px 75px; animation: boyBodyKata 4.2s infinite ease-in-out; }
-  .walking-bart .leg-l { transform-origin: 58px 78px; animation: walkLegLeft 0.75s infinite ease-in-out; }
-  .walking-bart .leg-r { transform-origin: 70px 78px; animation: walkLegRight 0.75s infinite ease-in-out; }
+  .walking-bart .leg-l { transform-origin: 58px 78px; animation: walkLegLeft 0.75s infinite ease-in-out, var(--hero-legs-follow, legsFollowBoyKata) var(--hero-legs-dur, 4.2s) var(--hero-legs-iter, infinite) var(--hero-legs-ease, ease-in-out); }
+  .walking-bart .leg-r { transform-origin: 70px 78px; animation: walkLegRight 0.75s infinite ease-in-out, var(--hero-legs-follow, legsFollowBoyKata) var(--hero-legs-dur, 4.2s) var(--hero-legs-iter, infinite) var(--hero-legs-ease, ease-in-out); }
   .walking-bart .boy-sword-arm { transform-origin: 74px 62px; animation: boySwordKata 4.2s infinite ease-in-out; }
 
   .walking-bart .alien-body { transform-origin: 158px 75px; animation: alienBodyKata 4.2s infinite ease-in-out; }
-  .walking-bart .alien-leg-l { transform-origin: 150px 78px; animation: walkLegRight 0.75s infinite ease-in-out; }
-  .walking-bart .alien-leg-r { transform-origin: 162px 78px; animation: walkLegLeft 0.75s infinite ease-in-out; }
+  .walking-bart .alien-leg-l { transform-origin: 150px 78px; animation: walkLegRight 0.75s infinite ease-in-out, var(--alien-legs-follow, legsFollowAlienKata) var(--alien-legs-dur, 4.2s) var(--alien-legs-iter, infinite) var(--alien-legs-ease, ease-in-out); }
+  .walking-bart .alien-leg-r { transform-origin: 162px 78px; animation: walkLegLeft 0.75s infinite ease-in-out, var(--alien-legs-follow, legsFollowAlienKata) var(--alien-legs-dur, 4.2s) var(--alien-legs-iter, infinite) var(--alien-legs-ease, ease-in-out); }
   .walking-bart .alien-sword-arm { transform-origin: 146px 62px; animation: alienSwordKata 4.2s infinite ease-in-out; }
   .walking-bart #laserClashSparks { animation: clashSparkKata 4.2s infinite ease-in-out; }
   .walking-bart #heroSlashArc { transform-origin: 105px 46px; animation: slashTrailHeroPulse 4.2s infinite ease-in-out; }
@@ -1358,6 +1358,35 @@
   .duel-victory-finale #alienSlashArc {
     display: none !important;
   }
+
+  /* Legs stay attached: they keep their own walk swing (transform) and follow every body move with the separate
+     `translate` property, using the same offsets and timing as the matching body keyframes above. */
+  @keyframes legsFollowBoyKata {
+    0%, 100% { translate: 0px 0px; } 12% { translate: 8px -2px; } 24% { translate: -5px -11px; } 38% { translate: 11px 2px; }
+    52% { translate: 4px -6px; } 68% { translate: 13px -1px; } 84% { translate: -7px 1px; }
+  }
+  @keyframes legsFollowAlienKata {
+    0%, 100% { translate: 0px 0px; } 12% { translate: -5px 1px; } 24% { translate: -11px 2px; } 38% { translate: 6px -8px; }
+    52% { translate: -6px -2px; } 68% { translate: 9px 2px; } 84% { translate: -12px -3px; }
+  }
+  @keyframes legsFollowHeroSpin { 0%, 100% { translate: 0px 0px; } 30% { translate: 18px -16px; } 60% { translate: 28px -4px; } }
+  @keyframes legsFollowHeroSlam { 0%, 100% { translate: 0px 0px; } 35% { translate: 14px -22px; } 65% { translate: 26px 4px; } }
+  @keyframes legsFollowHeroFlurry { 0%, 100% { translate: 0px 0px; } 20% { translate: 22px -5px; } 40% { translate: 12px 3px; } 60% { translate: 28px -6px; } 80% { translate: 20px 0px; } }
+  @keyframes legsFollowBoyRecoil { 0%, 100% { translate: 0px 0px; } 45% { translate: -16px -4px; } 75% { translate: -10px 2px; } }
+  @keyframes legsFollowAlienKnockback { 0%, 100% { translate: 0px 0px; } 45% { translate: 18px -6px; } 75% { translate: 12px 2px; } }
+  @keyframes legsFollowAlienSmash { 0%, 100% { translate: 0px 0px; } 35% { translate: -18px -18px; } 65% { translate: -26px 3px; } }
+  @keyframes legsFollowAlienSpin { 0%, 100% { translate: 0px 0px; } 45% { translate: -24px -12px; } 80% { translate: -20px 0px; } }
+  @keyframes legsFollowHeroVictory { 0%, 100% { translate: 12px 0px; } 50% { translate: 12px -6px; } }
+
+  .duel-move-hero-spin, .duel-move-hero-slam, .duel-move-hero-flurry, .duel-move-alien-smash, .duel-move-alien-spin {
+    --hero-legs-dur: 0.85s; --hero-legs-iter: 1; --alien-legs-dur: 0.85s; --alien-legs-iter: 1;
+  }
+  .duel-move-hero-spin { --hero-legs-follow: legsFollowHeroSpin; --hero-legs-ease: cubic-bezier(0.22, 1, 0.36, 1); --alien-legs-follow: legsFollowAlienKnockback; --alien-legs-ease: ease-out; }
+  .duel-move-hero-slam { --hero-legs-follow: legsFollowHeroSlam; --hero-legs-ease: cubic-bezier(0.22, 1, 0.36, 1); --alien-legs-follow: legsFollowAlienKnockback; --alien-legs-ease: ease-out; }
+  .duel-move-hero-flurry { --hero-legs-follow: legsFollowHeroFlurry; --hero-legs-ease: ease-in-out; --alien-legs-follow: legsFollowAlienKnockback; --alien-legs-ease: ease-out; }
+  .duel-move-alien-smash { --alien-legs-follow: legsFollowAlienSmash; --alien-legs-ease: cubic-bezier(0.22, 1, 0.36, 1); --hero-legs-follow: legsFollowBoyRecoil; --hero-legs-ease: ease-out; }
+  .duel-move-alien-spin { --alien-legs-follow: legsFollowAlienSpin; --alien-legs-ease: cubic-bezier(0.22, 1, 0.36, 1); --hero-legs-follow: legsFollowBoyRecoil; --hero-legs-ease: ease-out; }
+  .duel-victory-finale .leg-l, .duel-victory-finale .leg-r { animation: legsFollowHeroVictory 0.9s infinite ease-in-out !important; }
 
   #duelStageGroup, #boyPostureGroup, #alienPostureGroup, #heroPowerFill, #alienPowerFill, #clashMeterSpark {
     transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1876,7 +1905,7 @@
 <body>
 
 <!-- Etiqueta Global de Verificación de Despliegue (visible en Acceso Privado y Pantalla Principal) -->
-<div class="build-timestamp">Updated: 07:28 PM - 12/01/2026</div>
+<div class="build-timestamp">Updated: 07:46 PM - 12/01/2026</div>
 
 <!-- Pantalla de Usuario y Contraseña (Acceso Privado: R / D) con soporte completo para tecla Enter -->
 <div id="authOverlay" class="auth-overlay" onclick="handleAuthOverlayClick(event)">
@@ -1920,7 +1949,7 @@
       </div>
     </form>
     <div style="font-size: 10px; color: #64748b; font-family: monospace; margin-top: 2px;">
-      Updated: 07:28 PM - 12/01/2026
+      Updated: 07:46 PM - 12/01/2026
     </div>
   </div>
 </div>
@@ -2619,8 +2648,8 @@
   </div>
 </main>
 
-<script id="audioDataScript" src="audio-data.js?v=1796171283032"></script>
-<script id="audioDataEsScript" src="audio-data-es.js?v=1796171283032"></script>
+<script id="audioDataScript" src="audio-data.js?v=1796172369950"></script>
+<script id="audioDataEsScript" src="audio-data-es.js?v=1796172369950"></script>
 <script>
 // Autenticación Acceso Privado: R (Baerga), student (study) y admin (Santana) con soporte para Enter
 let currentInstance = 'R'; // 'R' or 'D' (where 'D' represents the 'student' instance)
@@ -6895,6 +6924,22 @@ function enhanceDuelSvg3D(themeKey) {
   }
 }
 
+// Adds a hip piece (in the leg colour) to each body, behind the torso, so the body/leg joint stays covered even when the body leans
+function attachDuelHipJoints(svgRoot, idPrefix = '') {
+  if (!svgRoot) return;
+  const NS = 'http://www.w3.org/2000/svg';
+  [['.bart-body', '.leg-l', 61, 10.5], ['.alien-body', '.alien-leg-l', 158, 13]].forEach(([bodySel, legSel, cx, rx]) => {
+    const body = svgRoot.querySelector(bodySel);
+    const legShape = svgRoot.querySelector(`${legSel} path`);
+    if (!body || !legShape || body.querySelector('.duel-hip-joint')) return;
+    const hip = document.createElementNS(NS, 'ellipse');
+    hip.setAttribute('class', 'duel-hip-joint');
+    hip.setAttribute('cx', cx); hip.setAttribute('cy', '78.5'); hip.setAttribute('rx', rx); hip.setAttribute('ry', '4.6');
+    hip.setAttribute('fill', legShape.getAttribute('fill') || '#475569');
+    body.insertBefore(hip, body.firstChild);
+  });
+}
+
 function applyBookAnimationTheme(quizObj) {
   const key = getBookAnimationKeyForQuiz(quizObj);
   const theme = BOOK_ANIMATION_THEMES[key] || BOOK_ANIMATION_THEMES.key_hunters;
@@ -6902,10 +6947,12 @@ function applyBookAnimationTheme(quizObj) {
   if (container && activeBookAnimationKey !== key) {
     activeBookAnimationKey = key;
     container.innerHTML = theme.svg;
+    attachDuelHipJoints(container);
     enhanceDuelSvg3D(key);
     renderDuelVisualState(duelMomentum, null);
   } else {
     activeBookAnimationKey = key;
+    attachDuelHipJoints(container);
     enhanceDuelSvg3D(key);
   }
 }
@@ -7847,6 +7894,7 @@ function startFinalBattle() {
   // Smaller fighters (scaled around their feet) leave room to walk left and right
   const stage = $('duelStageGroup');
   if (stage) stage.setAttribute('transform', 'translate(110 108) scale(0.58) translate(-110 -108)');
+  attachDuelHipJoints(svg);
   enemy.classList.add('fb-enemy-target');
   const hitArea = document.createElementNS(NS, 'rect');
   hitArea.setAttribute('x', '126'); hitArea.setAttribute('y', '0'); hitArea.setAttribute('width', '66'); hitArea.setAttribute('height', '112');
@@ -7919,8 +7967,7 @@ function startFinalBattle() {
     ['alienLaserGlow', 'alienLaserCore'].forEach(id => { const el = $(id); if (el) el.style.display = 'none'; });
     arena.classList.remove('walking-bart');
     hero.setAttribute('transform', `translate(${st.heroX.toFixed(1)} 0)`);
-    const heroBody = hero.querySelector('.bart-body');
-    if (heroBody) heroBody.classList.add('fb-hero-win');
+    hero.querySelectorAll('.bart-body, .leg-l, .leg-r').forEach(part => part.classList.add('fb-hero-win'));
     st.moveDir = 0;
     try { playCorrectSound(true); } catch (e) {}
     const secs = ((performance.now() - st.startedAt) / 1000).toFixed(1);
