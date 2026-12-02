@@ -1876,7 +1876,7 @@
 <body>
 
 <!-- Etiqueta Global de Verificación de Despliegue (visible en Acceso Privado y Pantalla Principal) -->
-<div class="build-timestamp">Updated: 09:35 AM - 12/01/2026</div>
+<div class="build-timestamp">Updated: 07:28 PM - 12/01/2026</div>
 
 <!-- Pantalla de Usuario y Contraseña (Acceso Privado: R / D) con soporte completo para tecla Enter -->
 <div id="authOverlay" class="auth-overlay" onclick="handleAuthOverlayClick(event)">
@@ -1920,7 +1920,7 @@
       </div>
     </form>
     <div style="font-size: 10px; color: #64748b; font-family: monospace; margin-top: 2px;">
-      Updated: 09:35 AM - 12/01/2026
+      Updated: 07:28 PM - 12/01/2026
     </div>
   </div>
 </div>
@@ -2619,8 +2619,8 @@
   </div>
 </main>
 
-<script id="audioDataScript" src="audio-data.js?v=1796135738082"></script>
-<script id="audioDataEsScript" src="audio-data-es.js?v=1796135738082"></script>
+<script id="audioDataScript" src="audio-data.js?v=1796171283032"></script>
+<script id="audioDataEsScript" src="audio-data-es.js?v=1796171283032"></script>
 <script>
 // Autenticación Acceso Privado: R (Baerga), student (study) y admin (Santana) con soporte para Enter
 let currentInstance = 'R'; // 'R' or 'D' (where 'D' represents the 'student' instance)
@@ -8124,7 +8124,7 @@ let unlockedAdminPassword = null;
 let studioAttachments = []; // { id, kind: 'image'|'pdf'|'text', name, mimeType, base64Data, textContent, previewUrl, sizeStr }
 let defaultChapter1ReaderHtml = '';
 let customQuizzes = [];
-let activeQuizId = 'trapped_invisible_invasion_ch1_2';
+let activeQuizId = 'trapped_invisible_invasion_ch6_8';
 let currentActiveQuiz = null;
 
 function checkUrlHashSetup() {
@@ -8199,6 +8199,533 @@ function updateCloudSyncBadge() {
     badge.style.color = '#fbbf24';
   }
 }
+
+const BUILT_IN_TRAPPED2_CH6_8_QUIZ = {
+  "id": "trapped_invisible_invasion_ch6_8",
+  "book": "Trapped in a Video Game: The Invisible Invasion",
+  "title": "Trapped in a Video Game #2 (The Invisible Invasion): Chapters 6, 7 & 8",
+  "description": "Chapters 6, 7 and 8 (Pages 37–54). Stu captures Jesse with his velociraptor, Eric wins him back in a duel against the Upside Down Flamezoid, and Mr. Gregory explains the leash and the plan to sneak into Bionosoft.",
+  "instance": "R",
+  "createdAt": "Dec 2, 2026",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Who was looking at Jesse through a phone while the velociraptor attacked him?",
+      "options": [
+        "Stu Sullinger, a kid from his class",
+        "Eric Conrad, his best friend",
+        "Mr. Gregory, Charlie’s dad",
+        "Mark Whitman, his missing classmate"
+      ],
+      "correct": 0,
+      "hint": "Jesse describes him as kinda tall and not the brightest kid in class.",
+      "word": "LEASH",
+      "clue": "A strap or cord used to keep a pet close to you",
+      "pageTitle": "A Kid From Class",
+      "pageExcerpt": "I spun around. Stu Sullinger, a kinda tall, kinda dumb kid from my class, was looking at me through his phone with a bewildered expression on his face."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: Stu quickly understood that the real Jesse was inside the game and needed help.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "hint": "Think about what Stu kept saying about Jesse making a “character.”",
+      "word": "TONGUE",
+      "clue": "The part inside your mouth that you use to taste and lick",
+      "pageTitle": "Stu Doesn’t Get It",
+      "pageExcerpt": "“How did Jesse make himself a character in the game?!” “I’m not a character in the game! I AM in the game!”"
+    },
+    {
+      "type": "match",
+      "q": "Match each part of the bathroom battle with what happened:",
+      "pairs": [
+        {
+          "left": "The velociraptor’s eyes",
+          "right": "Turned glowing red after Stu swiped on his phone",
+          "rightVariants": [
+            "Turned glowing red after Stu swiped on his phone",
+            "Began to glow red right before the dinosaur crouched",
+            "Lit up red when Stu powered up the attack",
+            "Went red as the dinosaur started snorting like a bull"
+          ]
+        },
+        {
+          "left": "Jesse’s ice power",
+          "right": "Only made a weak, slushy snowball",
+          "rightVariants": [
+            "Only made a weak, slushy snowball",
+            "Fizzled out because it had not had enough time to refill",
+            "Lobbed a sad little snowball at the dinosaur’s face",
+            "Needed longer than three minutes before it worked again"
+          ]
+        },
+        {
+          "left": "The toilet stall door",
+          "right": "What Jesse was head-butted straight through",
+          "rightVariants": [
+            "What Jesse was head-butted straight through",
+            "Where the charging dinosaur sent Jesse flying",
+            "What Jesse crashed through after he jumped too late",
+            "The door the head-butt knocked Jesse past"
+          ]
+        },
+        {
+          "left": "The counter",
+          "right": "What the velociraptor climbed onto while Jesse begged Stu for help",
+          "rightVariants": [
+            "What the velociraptor climbed onto while Jesse begged Stu for help",
+            "Where the dinosaur perched as Jesse shouted for it to stop",
+            "The spot the dinosaur climbed up on during the fight",
+            "What the dinosaur got on top of before launching itself"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "A mop bucket Jesse used as a helmet",
+        "The hand dryer that scared the dinosaur away",
+        "A window Jesse climbed out of to escape",
+        "The fire alarm Stu pulled by accident"
+      ],
+      "hint": "Think about what changed color, what fizzled, what Jesse crashed through, and what the dinosaur climbed on.",
+      "word": "CAFETERIA",
+      "clue": "The big room at school where students eat lunch",
+      "pageTitle": "The Bathroom Battle",
+      "pageExcerpt": "The velociraptor put its head down and charged. I tried to jump out of the way, but I was too late. It head-butted me through the toilet stall door."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: After the velociraptor’s final pounce, Stu looked like a 100-foot-tall giant to Jesse.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "hint": "Jesse had a very good view of one of Stu’s nostrils.",
+      "word": "SCRATCH",
+      "clue": "To rub with your fingernails, like when something itches",
+      "pageTitle": "Got Him!",
+      "pageExcerpt": "All I could see was Stu’s face. He looked like a 100-foot-tall giant."
+    },
+    {
+      "type": "mc",
+      "q": "What happened to Jesse the moment Stu clicked off his phone?",
+      "options": [
+        "The lights went out all around him and he dropped to the ground.",
+        "He popped back out into the school bathroom.",
+        "He shrank to the size of a bug.",
+        "He woke up at home in his own bed."
+      ],
+      "correct": 0,
+      "hint": "Everything around Jesse changed as soon as the screen turned off.",
+      "word": "LIGHTNING",
+      "clue": "A bright flash of electricity in the sky during a storm",
+      "pageTitle": "Phone Off",
+      "pageExcerpt": "Stu reached down and clicked off his phone. As soon as he did, the lights went out all around me, and I dropped to the ground."
+    },
+    {
+      "type": "match",
+      "q": "Match each thing Jesse finds inside Stu’s phone with its description:",
+      "pairs": [
+        {
+          "left": "The clear cube",
+          "right": "Big see-through box Jesse was trapped inside",
+          "rightVariants": [
+            "Big see-through box Jesse was trapped inside",
+            "Jesse’s glass prison floating in space",
+            "One of a whole sea of matching boxes",
+            "The see-through box where Jesse sat down in a corner"
+          ]
+        },
+        {
+          "left": "The night-light",
+          "right": "Dim light that clicked on after a second in the dark",
+          "rightVariants": [
+            "Dim light that clicked on after a second in the dark",
+            "Faint glow that let Jesse’s eyes adjust",
+            "Small light that came on once the phone was off",
+            "Soft light that showed Jesse where he was"
+          ]
+        },
+        {
+          "left": "The tap on the shoulder",
+          "right": "How Jesse found out he was not alone",
+          "rightVariants": [
+            "How Jesse found out he was not alone",
+            "What made Jesse turn around and scream",
+            "The surprise that came right before “AHHHHHHHH!”",
+            "The touch Jesse felt just before seeing the dinosaur"
+          ]
+        },
+        {
+          "left": "The bump on Jesse’s head",
+          "right": "The spot the velociraptor sniffed and tapped",
+          "rightVariants": [
+            "The spot the velociraptor sniffed and tapped",
+            "What the dinosaur seemed most interested in",
+            "The sore place from hitting the toilet",
+            "Where the dinosaur stopped while walking around Jesse"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "A ladder leading back up to the bathroom",
+        "A glowing exit sign above a red door",
+        "A map showing every Wild Thing in the school",
+        "A sleeping Bigfoot curled up in the next box"
+      ],
+      "hint": "Think about Jesse’s prison, the small light, the surprise from behind, and what the dinosaur checked on.",
+      "word": "STOMACH",
+      "clue": "The part of your body where food goes after you swallow it",
+      "pageTitle": "Inside the Phone",
+      "pageExcerpt": "After my eyes adjusted, I found that I was trapped inside a big clear cube, surrounded by a sea of similar cubes, all floating in space."
+    },
+    {
+      "type": "mc",
+      "q": "What did the velociraptor really want from Jesse inside the phone?",
+      "options": [
+        "To have its head scratched between the eyes",
+        "To eat him in one bite",
+        "To battle him one more time",
+        "To be shown the way out"
+      ],
+      "correct": 0,
+      "hint": "It kept nudging Jesse’s hand and lowering its head.",
+      "word": "STANCE",
+      "clue": "The way you stand when you get ready to fight or play a sport",
+      "pageTitle": "A Friendly Dinosaur",
+      "pageExcerpt": "After a few seconds, it nudged my hand with its snout and put its head down again. I scratched the velociraptor’s head between its eyes."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: The velociraptor wagged its tail like a dog and licked Jesse before running off.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "hint": "Think about how the dinosaur acted once Jesse did what it wanted.",
+      "word": "CAPTURE",
+      "clue": "To catch something and keep it",
+      "pageTitle": "Like a Dog",
+      "pageExcerpt": "The dinosaur leaned into the scratch and wagged its tail like a dog. Finally, it licked me with its gross dinosaur tongue and bounded off into the darkness."
+    },
+    {
+      "type": "mc",
+      "q": "Where were Stu and his buddies when the lights came back on and Jesse got pulled into the air?",
+      "options": [
+        "In the cafeteria",
+        "In the gym",
+        "On the playground",
+        "In the school library"
+      ],
+      "correct": 0,
+      "hint": "Stu was showing off his new catch to his friends where everyone eats.",
+      "word": "BEWILDERED",
+      "clue": "Very confused and surprised",
+      "pageTitle": "Showing Off",
+      "pageExcerpt": "Suddenly, the lights came back on, and I felt myself get sucked back into the air. Stu and his buddies appeared in front of me. It looked like we were in the cafeteria."
+    },
+    {
+      "type": "mc",
+      "q": "Which of Eric’s Wild Things did Stu insist on fighting?",
+      "options": [
+        "The Upside Down Flamezoid",
+        "The Level 3 Starmander",
+        "The Fluffy Chupachu",
+        "The Freezard"
+      ],
+      "correct": 0,
+      "hint": "It is the one Eric skipped past without mentioning.",
+      "word": "SILENCE",
+      "clue": "When there is no sound at all",
+      "pageTitle": "The One He Skipped",
+      "pageExcerpt": "“An Upside Down Flamezoid? You have an Upside Down Flamezoid?! I don’t know anyone who has an Upside Down Flamezoid!”"
+    },
+    {
+      "type": "match",
+      "q": "Match each Wild Thing with its description:",
+      "pairs": [
+        {
+          "left": "Sliceasaurus",
+          "right": "Stu’s dinosaur that beat Jesse in about five seconds",
+          "rightVariants": [
+            "Stu’s dinosaur that beat Jesse in about five seconds",
+            "The velociraptor that belongs to Stu",
+            "Stu’s fighter from the bathroom battle",
+            "The dinosaur Stu brags about to Eric"
+          ]
+        },
+        {
+          "left": "Upside Down Flamezoid",
+          "right": "Big black bat with no eyes that shoots fire from its mouth",
+          "rightVariants": [
+            "Big black bat with no eyes that shoots fire from its mouth",
+            "Rare bat nobody Stu knows has ever owned",
+            "Eric’s giant bat with a deafening scream",
+            "Eyeless bat that burned a hole in the floor"
+          ]
+        },
+        {
+          "left": "Starmander",
+          "right": "Level 3 Wild Thing Eric calls pretty sweet",
+          "rightVariants": [
+            "Level 3 Wild Thing Eric calls pretty sweet",
+            "The one Eric names right after the bat he skipped",
+            "Eric’s Level 3 that he tries to show off instead",
+            "Wild Thing Eric hopes Stu will be impressed by"
+          ]
+        },
+        {
+          "left": "Fluffy Chupachu",
+          "right": "Eric’s last offer before Stu starts walking away",
+          "rightVariants": [
+            "Eric’s last offer before Stu starts walking away",
+            "What Eric asks if he can interest Stu in",
+            "The fluffy one Eric suggests instead of the bat",
+            "Eric’s final try at a different trade"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Purple gecko that grows a very long neck",
+        "Robot shark that swims through the hallway",
+        "Tiny dragon that lives in Eric’s backpack",
+        "Golden eagle that carries players home"
+      ],
+      "hint": "Think about Stu’s dinosaur, the rare bat, the Level 3, and Eric’s last offer.",
+      "word": "PUZZLED",
+      "clue": "Confused; not sure what is going on",
+      "pageTitle": "Eric’s Wild Things",
+      "pageExcerpt": "“He just showed up in the bathroom. My Sliceasaurus took him out in, like, five seconds.”"
+    },
+    {
+      "type": "tf",
+      "q": "True or False: Eric agreed to the duel only if there were no attack boosters.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "hint": "Remember the one rule Eric gave when he finally said OK.",
+      "word": "SNOUT",
+      "clue": "The long nose and mouth of an animal",
+      "pageTitle": "The Deal",
+      "pageExcerpt": "“Wait! OK. I’ll do it. But no attack boosters.”"
+    },
+    {
+      "type": "mc",
+      "q": "What happened to Jesse when Stu struck him with a bolt from his phone?",
+      "options": [
+        "He grew to 12 feet tall.",
+        "He turned completely invisible.",
+        "He shrank to two inches tall.",
+        "He fell fast asleep."
+      ],
+      "correct": 0,
+      "hint": "Stu broke the one rule of the duel, and Jesse suddenly looked down on everyone.",
+      "word": "CREATURE",
+      "clue": "An animal or living being, sometimes a strange one",
+      "pageTitle": "Attack Booster",
+      "pageExcerpt": "“Ouch!” Everything flashed white. When the world came back into focus, I was looking down on Eric and his bat from my new height of 12 feet tall."
+    },
+    {
+      "type": "mc",
+      "q": "How did the duel between Jesse and the bat end?",
+      "options": [
+        "The bat smiled a toothy smile and swallowed Jesse whole.",
+        "Jesse iced both of the bat’s wings and won.",
+        "Stu got bored and turned off his phone.",
+        "A teacher walked in and took the phones away."
+      ],
+      "correct": 0,
+      "hint": "It looked bad for Jesse, but it was exactly how Eric could get him back.",
+      "word": "RECHARGE",
+      "clue": "To fill something with power again, like a battery",
+      "pageTitle": "The End of the Duel",
+      "pageExcerpt": "At that moment, the bat turned to me, smiled a toothy smile, opened its giant mouth, and swallowed me whole."
+    },
+    {
+      "type": "match",
+      "q": "Match each character with what they did:",
+      "pairs": [
+        {
+          "left": "Stu",
+          "right": "Used an attack booster anyway and said “Oops”",
+          "rightVariants": [
+            "Used an attack booster anyway and said “Oops”",
+            "Wanted to keep Jesse in his phone forever",
+            "Shouted “GOT HIM!” after the bathroom battle",
+            "Complained that losing the duel was not fair"
+          ]
+        },
+        {
+          "left": "Eric",
+          "right": "Danced in place for a full minute after winning",
+          "rightVariants": [
+            "Danced in place for a full minute after winning",
+            "Is so bad at lying that he nods and shakes his head at once",
+            "Asked to borrow a grown-up’s credit card",
+            "Forgot for a moment that his best friend was inside his phone"
+          ]
+        },
+        {
+          "left": "Jesse",
+          "right": "Yelled “You are the worst!” as soon as he hit the floor",
+          "rightVariants": [
+            "Yelled “You are the worst!” as soon as he hit the floor",
+            "Shouted for someone to tell Mr. Gregory he was sorry",
+            "Was 12 feet tall for part of the duel",
+            "Fell asleep while trapped in a glass box"
+          ]
+        },
+        {
+          "left": "Mr. Gregory",
+          "right": "Poked his head out of a bush next to the dumpsters",
+          "rightVariants": [
+            "Poked his head out of a bush next to the dumpsters",
+            "Says he cannot use his credit card or “they” will find him",
+            "Got panicky when he heard the words “leash reasons”",
+            "Says he has seen Mark with his own eyes"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Charlie, who traded Jesse for a T. rex",
+        "The principal, who banned phones at lunch",
+        "Jesse’s mom, who drove to school to find him",
+        "A lunch lady, who chased the bat with a broom"
+      ],
+      "hint": "Think about who cheated, who celebrated, who was angry, and who was hiding.",
+      "word": "FROZEN",
+      "clue": "Turned to ice, or stuck completely still",
+      "pageTitle": "Who Did What",
+      "pageExcerpt": "Eric didn’t hear Stu’s whining because he was too busy dancing in place."
+    },
+    {
+      "type": "mc",
+      "q": "Why couldn’t Jesse walk out of the cafeteria?",
+      "options": [
+        "He was on a leash and could only go so far from Eric’s phone.",
+        "The doors were locked from the outside.",
+        "A Bigfoot was blocking the hallway.",
+        "His legs were still stuck in ice."
+      ],
+      "correct": 0,
+      "hint": "Jesse felt a tug on his chest and could not take another step.",
+      "word": "TINGLE",
+      "clue": "A light prickly feeling, like when your foot falls asleep",
+      "pageTitle": "Stuck",
+      "pageExcerpt": "Just as I took my first step out of the cafeteria, I felt a tug on my chest. I tried to take another step. Stuck."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: Eric says a captured Wild Thing can be set free again whenever its owner wants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "hint": "Eric explains what you can and cannot do once you have caught a Wild Thing.",
+      "word": "CHARRED",
+      "clue": "Burned until it is black",
+      "pageTitle": "The Rules",
+      "pageExcerpt": "“Once you capture a Wild Thing, you can let it out on a leash to chase and battle other Wild Things, but you can never set it free again.”"
+    },
+    {
+      "type": "mc",
+      "q": "Why can’t Eric pay to make Jesse’s leash longer?",
+      "options": [
+        "His mom took her credit card number off his phone a long time ago.",
+        "The game does not sell longer leashes.",
+        "He already spent all his money on the bat.",
+        "Stu still has the password to his phone."
+      ],
+      "correct": 0,
+      "hint": "Paying in the game needs something that belongs to a grown-up.",
+      "word": "SCREECH",
+      "clue": "A loud, high, piercing cry",
+      "pageTitle": "No Can Do",
+      "pageExcerpt": "“No can do. My mom took her credit card number off my phone a looooong time ago.”"
+    },
+    {
+      "type": "match",
+      "q": "Match each thing with its description:",
+      "pairs": [
+        {
+          "left": "The leash",
+          "right": "Invisible line that keeps a caught Wild Thing near its owner",
+          "rightVariants": [
+            "Invisible line that keeps a caught Wild Thing near its owner",
+            "What gets longer if the player pays money",
+            "What always runs out of line in the end",
+            "The reason Jesse and Eric are stuck together"
+          ]
+        },
+        {
+          "left": "Bionosoft",
+          "right": "Video game company where Mark is trapped",
+          "rightVariants": [
+            "Video game company where Mark is trapped",
+            "Place Mr. Gregory says is doing very bad things",
+            "Where Jesse must be sneaked in to get out of Go Wild",
+            "Company Mr. Gregory is hiding from"
+          ]
+        },
+        {
+          "left": "The credit card",
+          "right": "What Eric asks Mr. Gregory to lend him",
+          "rightVariants": [
+            "What Eric asks Mr. Gregory to lend him",
+            "What Mr. Gregory has but is afraid to use",
+            "What Eric thinks every adult can simply hand over",
+            "What Eric wants for “leash reasons”"
+          ]
+        },
+        {
+          "left": "The bush by the dumpsters",
+          "right": "Where a whispered “Psst!” came from outside the school",
+          "rightVariants": [
+            "Where a whispered “Psst!” came from outside the school",
+            "Mr. Gregory’s hiding place at the school",
+            "Where the boys found the grown-up they were looking for",
+            "The spot a head with a phone poked out of"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "A secret tunnel under the cafeteria",
+        "The password that frees every Wild Thing",
+        "A golden phone that never runs out of battery",
+        "The school bus Mr. Gregory drives"
+      ],
+      "hint": "Think about what holds Jesse back, the company, what Eric wants to borrow, and the hiding place.",
+      "word": "PATHETIC",
+      "clue": "So weak or sad that you feel sorry for it",
+      "pageTitle": "Leash Reasons",
+      "pageExcerpt": "“Psst!” the bush next to the dumpsters whispered. We walked over. Mr. Gregory poked his head out with a phone in front of his face."
+    },
+    {
+      "type": "mc",
+      "q": "What does Mr. Gregory say is the only way to get Jesse out of Go Wild?",
+      "options": [
+        "Sneaking him into Bionosoft",
+        "Winning one hundred battles in a row",
+        "Deleting the game from Eric’s phone",
+        "Waiting 24 hours for the game to reset"
+      ],
+      "correct": 0,
+      "hint": "It means going to the very place Mr. Gregory is afraid of.",
+      "word": "DARKNESS",
+      "clue": "When there is no light at all",
+      "pageTitle": "The Only Way",
+      "pageExcerpt": "“The only way I can get you out of Go Wild is by sneaking you into Bionosoft.”"
+    }
+  ],
+  "readerHtml": "<p><em>Summary of Chapters 6, 7 and 8 (pages 37–54). Read the chapters in your book first; this page is a short reminder of what happens.</em></p>\n<div class=\"reader-chapter-title\">CHAPTER 6<br><span style=\"font-size:1.15em; font-weight:800;\">Got Him</span></div>\n<p>A battle begins in the school bathroom. The lights dim, battle music plays, and a velociraptor gets ready to fight Jesse. A classmate, Stu Sullinger, is watching the whole thing through his phone.</p>\n<p>Jesse begs Stu for help, but Stu does not understand. He thinks Jesse somehow made a game character that looks like himself, and he is excited to capture it.</p>\n<p>Jesse dodges a few attacks and tries his ice power, but it has not had enough time to recharge, so all he gets is a weak, slushy snowball. The dinosaur charges and knocks him through the toilet stall door, and he hits his head.</p>\n<p>The dinosaur pounces one last time. When Jesse opens his eyes, everything is quiet and Stu’s giant face is looking down at him. Stu has captured Jesse in his phone.</p>\n<div class=\"reader-chapter-title\" style=\"margin-top:2.5rem;\">CHAPTER 7<br><span style=\"font-size:1.15em; font-weight:800;\">Upside Down Flamezoid</span></div>\n<p>Jesse is stuck inside Stu’s phone. When Stu turns the phone off, Jesse finds himself in a clear cube, one of many floating in space. The velociraptor is in there too, but it turns out to be friendly: it checks the bump on Jesse’s head and just wants its head scratched.</p>\n<p>Later, Stu shows Jesse off to his friends in the cafeteria. Eric sees the screen and realizes what happened. He tries to get Stu to let Jesse go, and then to trade or duel for him.</p>\n<p>Stu will only duel against Eric’s rarest Wild Thing, a big eyeless bat called the Upside Down Flamezoid. Eric agrees, on the condition that nobody uses attack boosters.</p>\n<p>Jesse has to fight the bat, with Stu controlling him. Stu breaks the rule and makes Jesse 12 feet tall, and Jesse freezes one of the bat’s wings. Just when it looks like Stu will win, the bat swallows Jesse whole.</p>\n<div class=\"reader-chapter-title\" style=\"margin-top:2.5rem;\">CHAPTER 8<br><span style=\"font-size:1.15em; font-weight:800;\">The Leash</span></div>\n<p>Eric wins the duel, so Jesse now belongs to Eric’s phone. Eric celebrates for a while before letting Jesse out onto the cafeteria floor. Jesse is angry about how close that was.</p>\n<p>When Jesse tries to leave, something tugs him back. Eric explains that a captured Wild Thing is on a leash: it can be let out, but it can never be set free, and it cannot go far from its owner. A longer leash costs money, and Eric has no way to pay.</p>\n<p>The boys sneak outside and find Mr. Gregory hiding in a bush. He is upset to hear Jesse was captured. He has a credit card but is afraid to use it, because the video game company Bionosoft would find him.</p>\n<p>Mr. Gregory says Bionosoft is doing very bad things and that Mark is trapped there. Then he gives Jesse the news: the only way out of Go Wild is to sneak into Bionosoft.</p>"
+};
 
 const BUILT_IN_TRAPPED2_CH1_2_QUIZ = {
   "id": "trapped_invisible_invasion_ch1_2",
@@ -13894,11 +14421,11 @@ function getAllQuizzes() {
     questions: chapterOneQuestions,
     readerHtml: defaultChapter1ReaderHtml
   };
-  const extraR = customQuizzes.filter(q => q && (q.instance || 'R') === 'R' && q.id !== 'trapped_videogame_ch17_19' && q.id !== 'trapped_videogame_ch15_16' && q.id !== 'trapped_videogame_ch13_14' && q.id !== 'trapped_videogame_ch10_11_12' && q.id !== 'trapped_videogame_ch7_8_9' && q.id !== 'trapped_videogame_ch5_6' && q.id !== 'trapped_videogame_ch3_4' && q.id !== 'default_ch1' && q.id !== 'key_hunters1_ch1_2' && q.id !== 'key_hunters1_ch3_6' && q.id !== 'trapped_invisible_invasion_ch1_2');
-  return [BUILT_IN_TRAPPED2_CH1_2_QUIZ, BUILT_IN_KEYHUNTERS1_CH3_6_QUIZ, BUILT_IN_KEYHUNTERS1_CH1_2_QUIZ, BUILT_IN_CH17_19_QUIZ, BUILT_IN_CH15_16_QUIZ, BUILT_IN_CH13_14_QUIZ, BUILT_IN_CH10_11_12_QUIZ, BUILT_IN_CH7_8_9_QUIZ, BUILT_IN_CH5_6_QUIZ, BUILT_IN_CH3_4_QUIZ, defaultQuiz, ...extraR];
+  const extraR = customQuizzes.filter(q => q && (q.instance || 'R') === 'R' && q.id !== 'trapped_videogame_ch17_19' && q.id !== 'trapped_videogame_ch15_16' && q.id !== 'trapped_videogame_ch13_14' && q.id !== 'trapped_videogame_ch10_11_12' && q.id !== 'trapped_videogame_ch7_8_9' && q.id !== 'trapped_videogame_ch5_6' && q.id !== 'trapped_videogame_ch3_4' && q.id !== 'default_ch1' && q.id !== 'key_hunters1_ch1_2' && q.id !== 'key_hunters1_ch3_6' && q.id !== 'trapped_invisible_invasion_ch1_2' && q.id !== 'trapped_invisible_invasion_ch6_8');
+  return [BUILT_IN_TRAPPED2_CH6_8_QUIZ, BUILT_IN_TRAPPED2_CH1_2_QUIZ, BUILT_IN_KEYHUNTERS1_CH3_6_QUIZ, BUILT_IN_KEYHUNTERS1_CH1_2_QUIZ, BUILT_IN_CH17_19_QUIZ, BUILT_IN_CH15_16_QUIZ, BUILT_IN_CH13_14_QUIZ, BUILT_IN_CH10_11_12_QUIZ, BUILT_IN_CH7_8_9_QUIZ, BUILT_IN_CH5_6_QUIZ, BUILT_IN_CH3_4_QUIZ, defaultQuiz, ...extraR];
 }
 
-const CURRENT_DEFAULT_R_QUIZ_ID = 'trapped_invisible_invasion_ch1_2';
+const CURRENT_DEFAULT_R_QUIZ_ID = 'trapped_invisible_invasion_ch6_8';
 
 function loadLocalQuizzes() {
   try {
@@ -13998,7 +14525,7 @@ async function fetchCloudQuizzesLibrary() {
       const lastSeenCloudUpdate = localStorage.getItem('rs_apps_cloud_updated_at') || '';
       const cloudActiveForInst = currentInstance === 'D'
         ? (data.activeQuizIdD || CURRENT_DEFAULT_D_QUIZ_ID)
-        : (data.activeQuizIdR || data.activeQuizId || 'trapped_invisible_invasion_ch1_2');
+        : (data.activeQuizIdR || data.activeQuizId || 'trapped_invisible_invasion_ch6_8');
       if (data.updatedAt && data.updatedAt !== lastSeenCloudUpdate) {
         localStorage.setItem('rs_apps_cloud_updated_at', data.updatedAt);
         if (cloudActiveForInst) {
