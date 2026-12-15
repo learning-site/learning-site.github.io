@@ -1905,7 +1905,7 @@
 <body>
 
 <!-- Etiqueta Global de Verificación de Despliegue (visible en Acceso Privado y Pantalla Principal) -->
-<div class="build-timestamp">Updated: 07:46 PM - 12/01/2026</div>
+<div class="build-timestamp">Updated: 07:22 PM - 12/14/2026</div>
 
 <!-- Pantalla de Usuario y Contraseña (Acceso Privado: R / D) con soporte completo para tecla Enter -->
 <div id="authOverlay" class="auth-overlay" onclick="handleAuthOverlayClick(event)">
@@ -1949,7 +1949,7 @@
       </div>
     </form>
     <div style="font-size: 10px; color: #64748b; font-family: monospace; margin-top: 2px;">
-      Updated: 07:46 PM - 12/01/2026
+      Updated: 07:22 PM - 12/14/2026
     </div>
   </div>
 </div>
@@ -2648,8 +2648,8 @@
   </div>
 </main>
 
-<script id="audioDataScript" src="audio-data.js?v=1796172369950"></script>
-<script id="audioDataEsScript" src="audio-data-es.js?v=1796172369950"></script>
+<script id="audioDataScript" src="audio-data.js?v=1797294131842"></script>
+<script id="audioDataEsScript" src="audio-data-es.js?v=1797294131842"></script>
 <script>
 // Autenticación Acceso Privado: R (Baerga), student (study) y admin (Santana) con soporte para Enter
 let currentInstance = 'R'; // 'R' or 'D' (where 'D' represents the 'student' instance)
@@ -8171,7 +8171,7 @@ let unlockedAdminPassword = null;
 let studioAttachments = []; // { id, kind: 'image'|'pdf'|'text', name, mimeType, base64Data, textContent, previewUrl, sizeStr }
 let defaultChapter1ReaderHtml = '';
 let customQuizzes = [];
-let activeQuizId = 'trapped_invisible_invasion_ch6_8';
+let activeQuizId = 'trapped_invisible_invasion_ch9_10';
 let currentActiveQuiz = null;
 
 function checkUrlHashSetup() {
@@ -8246,6 +8246,533 @@ function updateCloudSyncBadge() {
     badge.style.color = '#fbbf24';
   }
 }
+
+const BUILT_IN_TRAPPED2_CH9_10_QUIZ = {
+  "id": "trapped_invisible_invasion_ch9_10",
+  "book": "Trapped in a Video Game: The Invisible Invasion",
+  "title": "Trapped in a Video Game #2 (The Invisible Invasion): Chapters 9 & 10",
+  "description": "Chapters 9 and 10 (Pages 55–73). Sneaking a longer leash and ice powers at the Bionosoft gate, making friends with Vinnie the velociraptor, and fighting across the lawn and warehouse to the door.",
+  "instance": "R",
+  "createdAt": "Dec 15, 2026",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "How long did they really keep hiking after Mr. Gregory told Eric it was “not too far”?",
+      "options": [
+        "About another hour",
+        "About five more minutes",
+        "The whole night",
+        "They took a bus the rest of the way"
+      ],
+      "correct": 0,
+      "hint": "Mr. Gregory was not telling the truth about the distance.",
+      "word": "SONAR",
+      "clue": "A way of finding things by sending out sound and listening for the echoes",
+      "pageTitle": "Not Too Far",
+      "pageExcerpt": "“Not too far,” Mr. Gregory lied. We hiked for another hour before Mr. Gregory motioned for Eric to be quiet."
+    },
+    {
+      "type": "mc",
+      "q": "What did the Bionosoft building look like?",
+      "options": [
+        "Big, black and windowless, with scary warning signs and an electric fence",
+        "A fun office full of Ping-Pong tables and arcade games",
+        "A shiny glass tower covered in cartoon cutouts",
+        "A tiny wooden cabin hidden in the trees"
+      ],
+      "correct": 0,
+      "hint": "Jesse says it looked more like a top-secret government building than a game company.",
+      "word": "ICICLE",
+      "clue": "A pointy spike of ice that hangs down",
+      "pageTitle": "Not a Fun Office",
+      "pageExcerpt": "The building was big, black, and windowless. Scary warning signs and an electric fence surrounded the whole thing."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: Mr. Gregory said the longest leash in the game is four hundred yards.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "hint": "Jesse asked this question right before leading everyone toward the little building by the gate.",
+      "word": "BLIZZARD",
+      "clue": "A huge snowstorm with strong winds",
+      "pageTitle": "How Long Is the Leash?",
+      "pageExcerpt": "“How long is the longest leash?” “Four hundred yards,” Mr. Gregory said."
+    },
+    {
+      "type": "mc",
+      "q": "How did Jesse get the numbers on the guard’s credit card?",
+      "options": [
+        "He pushed his head through the guard’s back pocket and into his wallet.",
+        "He asked the guard to read them out loud.",
+        "Eric took a picture of the card from the window.",
+        "Mr. Gregory hacked the guard’s computer."
+      ],
+      "correct": 0,
+      "hint": "Being invisible lets Jesse pass through things, even chairs and pants.",
+      "word": "LIZARD",
+      "clue": "A small reptile with scaly skin, four legs and a long tail",
+      "pageTitle": "Pop! Pop! Pop!",
+      "pageExcerpt": "I located the back pocket and pushed my head ever so slightly until . . . Pop! My face made it through the pocket."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: The CVV code is a three-digit number found on the front of a credit card.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "hint": "Eric reads where to find it, and Jesse has to go look again.",
+      "word": "DEVOURED",
+      "clue": "Eaten up quickly and hungrily",
+      "pageTitle": "What’s a CVV Code?",
+      "pageExcerpt": "“How am I supposed to know? I’m not the one with the credit card! Oh, wait, it says here that it’s a three-digit number on the back.”"
+    },
+    {
+      "type": "match",
+      "q": "Match each number with what it was for:",
+      "pairs": [
+        {
+          "left": "$49.99",
+          "right": "Price of the Ultimate Leash",
+          "rightVariants": [
+            "Price of the Ultimate Leash",
+            "Cost of the 400-yard leash",
+            "What a fake, invisible leash cost in real money",
+            "The leash Eric says helps catch faster Wild Things"
+          ]
+        },
+        {
+          "left": "$70",
+          "right": "About how much Eric spent on Jesse’s ice upgrades",
+          "rightVariants": [
+            "About how much Eric spent on Jesse’s ice upgrades",
+            "Cost of the Level 3, ice bazooka and other power-ups",
+            "What all the cha-chings added up to",
+            "Eric’s answer to “How much did all of that cost?”"
+          ]
+        },
+        {
+          "left": "$120",
+          "right": "Money the boys borrowed from Mr. Gregory",
+          "rightVariants": [
+            "Money the boys borrowed from Mr. Gregory",
+            "Amount Eric threw back to the guard as two bills",
+            "Total the boys needed to pay the guard back",
+            "Cash Mr. Gregory handed over after a promise"
+          ]
+        },
+        {
+          "left": "455",
+          "right": "The three-digit code from the back of the card",
+          "rightVariants": [
+            "The three-digit code from the back of the card",
+            "The CVV number Jesse went back to find",
+            "Number that made the payment work",
+            "Code Jesse read on his second trip into the wallet"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Price of a Fluffy Chupachu",
+        "Number of Wild Things on the lawn",
+        "How many yards away the guardhouse was",
+        "Height of the warehouse rafters in feet"
+      ],
+      "hint": "Think about the leash, the power-ups, the money they paid back, and the secret code.",
+      "word": "MARVELED",
+      "clue": "Was amazed by something",
+      "pageTitle": "Cha-Ching!",
+      "pageExcerpt": "“Uhhh,” Eric scrolled through his options. “The Ultimate Leash is $49.99.” ... He looked back at the phone. “Like $70.”"
+    },
+    {
+      "type": "mc",
+      "q": "How did the boys pay the guard back?",
+      "options": [
+        "Eric threw a $100 bill and a $20 bill into the little building.",
+        "They mailed him a check.",
+        "Jesse slipped the money back into his wallet.",
+        "Mr. Gregory handed it to him at the window."
+      ],
+      "correct": 0,
+      "hint": "The guard heard two soft sounds behind him and went to look.",
+      "word": "RAFTERS",
+      "clue": "The big beams that hold up a roof",
+      "pageTitle": "PLOP PLOP",
+      "pageExcerpt": "When the guard heard the bills hit the ground behind him, he walked over to investigate. His eyes got huge when he picked up a $100 and a $20."
+    },
+    {
+      "type": "mc",
+      "q": "What do the glowing game glasses let Mr. Gregory and Eric do?",
+      "options": [
+        "See and hear everything Jesse experiences and talk to him through a speaker in the frame",
+        "Make Jesse visible to his parents",
+        "Turn Jesse back into a real boy",
+        "Control every Wild Thing nearby"
+      ],
+      "correct": 0,
+      "hint": "Mr. Gregory pulled up live video on his computer to show them.",
+      "word": "WRECKAGE",
+      "clue": "The broken pieces left after a crash",
+      "pageTitle": "Hacked Glasses",
+      "pageExcerpt": "“When you’re wearing those, we can see and hear everything you’re experiencing in the game, and we can also communicate with you through an earpiece built into the frame.”"
+    },
+    {
+      "type": "tf",
+      "q": "True or False: Mr. Gregory told Jesse to unleash the ice bazooka if any Wild Things attacked.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "hint": "Think about who wanted the ice bazooka and who said the last thing they needed was a fight.",
+      "word": "MEMORIZE",
+      "clue": "To learn something so well that you remember it by heart",
+      "pageTitle": "No Ice Bazooka!",
+      "pageExcerpt": "“And if they do attack, unleash the ice bazooka!” Eric said. “No ice bazooka!” Mr. Gregory warned. “The last thing we need is for you to get into a fight!”"
+    },
+    {
+      "type": "mc",
+      "q": "Why did Mr. Gregory tell Jesse to abort the mission?",
+      "options": [
+        "The field was full of Wild Things with glowing red attack eyes.",
+        "His laptop battery died.",
+        "Eric ran out of money.",
+        "The guard saw Jesse."
+      ],
+      "correct": 0,
+      "hint": "These creatures were not wandering around peacefully like the ones outside Jesse’s house.",
+      "word": "GUARDHOUSE",
+      "clue": "A small building where a security worker watches a gate",
+      "pageTitle": "Abort Mission",
+      "pageExcerpt": "They were flexing and pacing and hissing, and every single one of them had glowing red attack eyes."
+    },
+    {
+      "type": "mc",
+      "q": "Why didn’t Jesse use the ice bazooka or run when the velociraptor showed up?",
+      "options": [
+        "Blasting would invite every Wild Thing to attack, and running would get him eaten.",
+        "Eric had not bought the ice bazooka yet.",
+        "His leash was too short to run.",
+        "Mr. Gregory had turned off his powers."
+      ],
+      "correct": 0,
+      "hint": "Both Eric and Mr. Gregory were giving him terrible advice.",
+      "word": "SWORD",
+      "clue": "A long, sharp blade with a handle, used for fighting",
+      "pageTitle": "Terrible Advice",
+      "pageExcerpt": "The ice bazooka would serve as a personal invitation to every Wild Thing on the lawn to attack at once. Running would get me about two steps before being devoured by a hungry dinosaur."
+    },
+    {
+      "type": "mc",
+      "q": "How did Jesse turn the angry velociraptor into a friend?",
+      "options": [
+        "He named it Vinnie and scratched its head.",
+        "He froze it with the ice bazooka.",
+        "He ran away until it got tired.",
+        "Eric captured it with his phone."
+      ],
+      "correct": 0,
+      "hint": "Jesse remembered what the friendly dinosaur inside Stu’s phone liked.",
+      "word": "LAPTOP",
+      "clue": "A small computer you can carry around",
+      "pageTitle": "Vinnie",
+      "pageExcerpt": "“My name is Jesse. Can I call you Vinnie? Vinnie the velociraptor?” I reached out my hand. The dinosaur snapped a few times, but I didn’t pull away. Instead, I gave it a head scratch."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: When Jesse scratched it, the velociraptor’s eyes changed from glowing red to light brown.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "hint": "Watch the dinosaur’s eyes and tail as it calms down.",
+      "word": "WAREHOUSE",
+      "clue": "A huge building used to store things",
+      "pageTitle": "Good Boy",
+      "pageExcerpt": "“Braw?” The dinosaur tilted its head and wagged its tail a little bit. Its eyes flickered from glowing red to light brown."
+    },
+    {
+      "type": "match",
+      "q": "Match each ice power with what it did:",
+      "pairs": [
+        {
+          "left": "Ice bazooka",
+          "right": "A laser beam of ice that froze the whole line of robot lizards",
+          "rightVariants": [
+            "A laser beam of ice that froze the whole line of robot lizards",
+            "Blast from a pointed fist that froze every lizard in place",
+            "The power Eric cheered for with “WOO-HOO!”",
+            "Icy beam that exploded out of Jesse’s hand"
+          ]
+        },
+        {
+          "left": "Ice sword",
+          "right": "Cut off the rhino’s extra-sharp horn",
+          "rightVariants": [
+            "Cut off the rhino’s extra-sharp horn",
+            "Appeared when Jesse squeezed his right hand",
+            "Blocked the rhino’s horn in a sword fight",
+            "Frozen blade Jesse fought the rhino with"
+          ]
+        },
+        {
+          "left": "Frosty fingers",
+          "right": "Froze the huge bird right in Jesse’s hand",
+          "rightVariants": [
+            "Froze the huge bird right in Jesse’s hand",
+            "Worked when Jesse grabbed the bird and squeezed",
+            "The power Eric shouted about after the bird",
+            "Stopped the creature trying to lift Jesse away"
+          ]
+        },
+        {
+          "left": "Iced ground",
+          "right": "Made a frozen lake that caused a 20-Wild Thing pileup",
+          "rightVariants": [
+            "Made a frozen lake that caused a 20-Wild Thing pileup",
+            "Made the white bear wipe out on its face",
+            "Tripped the whole mob chasing Vinnie",
+            "Slippery surface that stopped the crowd behind them"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Made Jesse fly over the fence",
+        "Turned the guard into a snowman",
+        "Melted the Upside Down Flamezoid",
+        "Opened the loading dock door with a key"
+      ],
+      "hint": "Think about the robot lizards, the rhino, the big bird, and the mob behind them.",
+      "word": "INVITATION",
+      "clue": "A request asking someone to come or join in",
+      "pageTitle": "Ice Powers",
+      "pageExcerpt": "A laser beam of ice exploded out of my hand and blasted through every lizard, freezing them in place."
+    },
+    {
+      "type": "match",
+      "q": "Match each Wild Thing on the Bionosoft lawn with its description:",
+      "pairs": [
+        {
+          "left": "Robot lizards",
+          "right": "A line of half-metal creatures, the first to greet them",
+          "rightVariants": [
+            "A line of half-metal creatures, the first to greet them",
+            "Metal-and-scale creatures frozen by the ice beam",
+            "Half-robot creatures lined up on the lawn",
+            "First Wild Things to block the way to the dock"
+          ]
+        },
+        {
+          "left": "Green rhinoceros",
+          "right": "Galloped up with an extra-long, extra-sharp horn",
+          "rightVariants": [
+            "Galloped up with an extra-long, extra-sharp horn",
+            "Tried to spear Jesse with its horn",
+            "Lost its horn in a sword fight",
+            "Charged in from Jesse’s right side"
+          ]
+        },
+        {
+          "left": "Huge feathery bird",
+          "right": "Swooped down and tried to lift Jesse off Vinnie",
+          "rightVariants": [
+            "Swooped down and tried to lift Jesse off Vinnie",
+            "Grabbed at Jesse’s head from above",
+            "Flying creature frozen in Jesse’s hand",
+            "Feathered attacker that came from the sky"
+          ]
+        },
+        {
+          "left": "White bear",
+          "right": "First to step onto the ice and wipe out",
+          "rightVariants": [
+            "First to step onto the ice and wipe out",
+            "Massive creature that slipped and started the pileup",
+            "Fell on its face on the frozen lake",
+            "Big white Wild Thing that tripped the others"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Friendly pear that rolled to the loading dock",
+        "Pink bird that sang Jesse a song",
+        "Tiny turtle that guarded the warehouse door",
+        "Golden horse that carried Mr. Gregory"
+      ],
+      "hint": "Think about who greeted them first, who had a horn, who came from the sky, and who slipped first.",
+      "word": "WHIMPERING",
+      "clue": "Making small, soft crying sounds",
+      "pageTitle": "The Bionosoft Lawn",
+      "pageExcerpt": "The first to greet us was a line of half-metal robot lizards. ... a green rhinoceros with an extra-long, extra-sharp horn galloped up on my right."
+    },
+    {
+      "type": "match",
+      "q": "Match each person or creature with what they did:",
+      "pairs": [
+        {
+          "left": "Mr. Gregory",
+          "right": "Worked on the game and knows a few hacks",
+          "rightVariants": [
+            "Worked on the game and knows a few hacks",
+            "Made the glowing glasses pop out of his computer",
+            "Guided Jesse over the earpiece",
+            "Said “We can’t lose both of you”"
+          ]
+        },
+        {
+          "left": "Eric",
+          "right": "Spent someone else’s money on cool ice powers",
+          "rightVariants": [
+            "Spent someone else’s money on cool ice powers",
+            "Kept shouting for the ice bazooka",
+            "Threw two balled-up bills to the guard",
+            "Typed in the card number while Jesse recited it"
+          ]
+        },
+        {
+          "left": "Jesse",
+          "right": "Read a credit card from inside the guard’s back pocket",
+          "rightVariants": [
+            "Read a credit card from inside the guard’s back pocket",
+            "Walked through every tree in the forest",
+            "Became friends with an angry dinosaur",
+            "Rode a dinosaur toward the loading dock"
+          ]
+        },
+        {
+          "left": "Vinnie",
+          "right": "Dinosaur that rolled over for a belly rub",
+          "rightVariants": [
+            "Dinosaur that rolled over for a belly rub",
+            "Carried Jesse across the lawn",
+            "Threw eggs at the giant bat",
+            "Shooed Jesse toward the door with skinny arms"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "Stu, who traded his Sliceasaurus for a Starmander",
+        "The guard, who chased Jesse through the woods",
+        "Charlie, who drove everyone to Bionosoft",
+        "Mark, who opened the loading dock door"
+      ],
+      "hint": "Think about the helper with the computer, the big spender, the invisible boy, and the dinosaur.",
+      "word": "WALLET",
+      "clue": "A small folding case for money and cards",
+      "pageTitle": "Who Did What",
+      "pageExcerpt": "“I worked on this game! I know a few hacks.” Mr. Gregory smiled, clearly quite proud of himself."
+    },
+    {
+      "type": "mc",
+      "q": "How did Jesse end up 50 feet in the air?",
+      "options": [
+        "An Upside Down Flamezoid rocketed him up into the rafters.",
+        "Vinnie tossed him over a wall.",
+        "He jumped off an ice ramp.",
+        "The robot lizards threw him."
+      ],
+      "correct": 0,
+      "hint": "He stepped right into the waiting claw of something big and black.",
+      "word": "GLASSES",
+      "clue": "Lenses in a frame that you wear on your face",
+      "pageTitle": "Upside Down",
+      "pageExcerpt": "An Upside Down Flamezoid rocketed me up into the warehouse rafters. By the time I got my bearings, I was hanging upside down 50 feet in the air."
+    },
+    {
+      "type": "match",
+      "q": "Match each moment in the warehouse with what happened:",
+      "pairs": [
+        {
+          "left": "Fire meets ice",
+          "right": "Made a waterfall pour from the rafters",
+          "rightVariants": [
+            "Made a waterfall pour from the rafters",
+            "Fight that ended in a draw",
+            "Both sides ran out of power at the same time",
+            "Jesse’s ice against the bat’s flames"
+          ]
+        },
+        {
+          "left": "WHOP!",
+          "right": "An egg smacked the bat in the face",
+          "rightVariants": [
+            "An egg smacked the bat in the face",
+            "Sound that saved Jesse from being eaten",
+            "Interruption just as the bat opened its mouth",
+            "Egg hit that made the bat grunt"
+          ]
+        },
+        {
+          "left": "Bat sonar",
+          "right": "High-pitched noises the bat used to find the egg thrower",
+          "rightVariants": [
+            "High-pitched noises the bat used to find the egg thrower",
+            "How the bat discovered Vinnie",
+            "Sound the bat sent out to search",
+            "The bat’s way of seeing without eyes"
+          ]
+        },
+        {
+          "left": "Ice ramp",
+          "right": "Happy accident that broke Jesse’s fall",
+          "rightVariants": [
+            "Happy accident that broke Jesse’s fall",
+            "Slid Jesse to the far end where he wanted to go",
+            "Made by icing while tumbling through the air",
+            "Kept Jesse from getting flattened on the cement"
+          ]
+        }
+      ],
+      "distractorVariants": [
+        "A trapdoor that dropped Jesse into the basement",
+        "A ladder Vinnie climbed up to the roof",
+        "A cage that locked the bat away",
+        "Fireworks that scared the robot lizards"
+      ],
+      "hint": "Think about the flames, the egg, how the bat “sees,” and Jesse’s landing.",
+      "word": "POCKET",
+      "clue": "A small pouch sewn into clothes",
+      "pageTitle": "Warehouse Battle",
+      "pageExcerpt": "The fire and ice met in the middle, causing a waterfall to start pouring from the warehouse rafters."
+    },
+    {
+      "type": "tf",
+      "q": "True or False: When the bat dropped him, Jesse crashed hard onto the cement floor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "hint": "Jesse braced for impact, but it never came.",
+      "word": "FENCE",
+      "clue": "A barrier around a yard or field",
+      "pageTitle": "Happy Accident",
+      "pageExcerpt": "It turns out my desperate icing combined with the wild tumbling worked together to create the happy accident of an ice ramp on the ground that not only broke my fall but also spit me out where I wanted to go!"
+    },
+    {
+      "type": "mc",
+      "q": "What did Vinnie do right before the bat unleashed its wall of fire?",
+      "options": [
+        "Shooed Jesse toward the door he needed to go through",
+        "Ran away out of the warehouse",
+        "Swallowed the baby bat",
+        "Climbed onto Jesse’s back"
+      ],
+      "correct": 0,
+      "hint": "Vinnie used his skinny dinosaur arms to help his friend.",
+      "word": "EARPIECE",
+      "clue": "A small speaker you wear in your ear",
+      "pageTitle": "Vinnie’s Goodbye",
+      "pageExcerpt": "He shooed me toward the door I needed to go through with his skinny dinosaur arms."
+    }
+  ],
+  "readerHtml": "<p><em>Summary of Chapters 9 and 10 (pages 55–73). Read the chapters in your book first; this page is a short reminder of what happens.</em></p>\n<div class=\"reader-chapter-title\">CHAPTER 9<br><span style=\"font-size:1.15em; font-weight:800;\">Ice Bazooka</span></div>\n<p>Mr. Gregory leads Jesse and Eric on a long hike through the woods to Bionosoft. The building is not a fun game office at all: it is big, black and windowless, with warning signs and an electric fence.</p>\n<p>Because Jesse is on Eric’s leash, both boys would have to get in. Jesse has an idea: a longer leash. Invisible, he slips into the guard’s booth and reads the numbers of the guard’s credit card, then goes back for the code on the back. Eric uses them to buy the Ultimate Leash, and then a pile of ice power-ups too.</p>\n<p>Mr. Gregory hacks the game to give Jesse glowing glasses, so he and Eric can see what Jesse sees and talk to him. The boys borrow $120 from Mr. Gregory and secretly pay the guard back.</p>\n<p>Jesse heads alone toward Bionosoft’s loading dock. Mr. Gregory says not to use the ice bazooka and not to get into fights. But the field in front of the building is full of Wild Things in attack mode, and a velociraptor sneaks up behind Jesse.</p>\n<div class=\"reader-chapter-title\" style=\"margin-top:2.5rem;\">CHAPTER 10<br><span style=\"font-size:1.15em; font-weight:800;\">Vinnie</span></div>\n<p>Using the ice bazooka would start a fight with everyone, and running would not work. So Jesse talks to the velociraptor, names it Vinnie and scratches its head. Its eyes turn from red to brown and it becomes his friend.</p>\n<p>Riding Vinnie, Jesse races toward the loading dock. With Mr. Gregory’s and Eric’s help over the earpiece, he freezes robot lizards, fights a rhino with an ice sword, freezes a huge bird and turns the ground into ice so the chasing Wild Things pile up.</p>\n<p>Inside the warehouse, Vinnie will not go further. An Upside Down Flamezoid grabs Jesse and carries him up to the rafters. Fire and ice fight to a draw, and the bat is about to eat Jesse when Vinnie hits it with eggs.</p>\n<p>The bat drops Jesse to chase Vinnie. Jesse’s ice makes a ramp that slides him to the door he needs. Vinnie shoos him through it, just as the army of Wild Things pours in and the bat breathes a wall of fire.</p>"
+};
 
 const BUILT_IN_TRAPPED2_CH6_8_QUIZ = {
   "id": "trapped_invisible_invasion_ch6_8",
@@ -14468,11 +14995,11 @@ function getAllQuizzes() {
     questions: chapterOneQuestions,
     readerHtml: defaultChapter1ReaderHtml
   };
-  const extraR = customQuizzes.filter(q => q && (q.instance || 'R') === 'R' && q.id !== 'trapped_videogame_ch17_19' && q.id !== 'trapped_videogame_ch15_16' && q.id !== 'trapped_videogame_ch13_14' && q.id !== 'trapped_videogame_ch10_11_12' && q.id !== 'trapped_videogame_ch7_8_9' && q.id !== 'trapped_videogame_ch5_6' && q.id !== 'trapped_videogame_ch3_4' && q.id !== 'default_ch1' && q.id !== 'key_hunters1_ch1_2' && q.id !== 'key_hunters1_ch3_6' && q.id !== 'trapped_invisible_invasion_ch1_2' && q.id !== 'trapped_invisible_invasion_ch6_8');
-  return [BUILT_IN_TRAPPED2_CH6_8_QUIZ, BUILT_IN_TRAPPED2_CH1_2_QUIZ, BUILT_IN_KEYHUNTERS1_CH3_6_QUIZ, BUILT_IN_KEYHUNTERS1_CH1_2_QUIZ, BUILT_IN_CH17_19_QUIZ, BUILT_IN_CH15_16_QUIZ, BUILT_IN_CH13_14_QUIZ, BUILT_IN_CH10_11_12_QUIZ, BUILT_IN_CH7_8_9_QUIZ, BUILT_IN_CH5_6_QUIZ, BUILT_IN_CH3_4_QUIZ, defaultQuiz, ...extraR];
+  const extraR = customQuizzes.filter(q => q && (q.instance || 'R') === 'R' && q.id !== 'trapped_videogame_ch17_19' && q.id !== 'trapped_videogame_ch15_16' && q.id !== 'trapped_videogame_ch13_14' && q.id !== 'trapped_videogame_ch10_11_12' && q.id !== 'trapped_videogame_ch7_8_9' && q.id !== 'trapped_videogame_ch5_6' && q.id !== 'trapped_videogame_ch3_4' && q.id !== 'default_ch1' && q.id !== 'key_hunters1_ch1_2' && q.id !== 'key_hunters1_ch3_6' && q.id !== 'trapped_invisible_invasion_ch1_2' && q.id !== 'trapped_invisible_invasion_ch6_8' && q.id !== 'trapped_invisible_invasion_ch9_10');
+  return [BUILT_IN_TRAPPED2_CH9_10_QUIZ, BUILT_IN_TRAPPED2_CH6_8_QUIZ, BUILT_IN_TRAPPED2_CH1_2_QUIZ, BUILT_IN_KEYHUNTERS1_CH3_6_QUIZ, BUILT_IN_KEYHUNTERS1_CH1_2_QUIZ, BUILT_IN_CH17_19_QUIZ, BUILT_IN_CH15_16_QUIZ, BUILT_IN_CH13_14_QUIZ, BUILT_IN_CH10_11_12_QUIZ, BUILT_IN_CH7_8_9_QUIZ, BUILT_IN_CH5_6_QUIZ, BUILT_IN_CH3_4_QUIZ, defaultQuiz, ...extraR];
 }
 
-const CURRENT_DEFAULT_R_QUIZ_ID = 'trapped_invisible_invasion_ch6_8';
+const CURRENT_DEFAULT_R_QUIZ_ID = 'trapped_invisible_invasion_ch9_10';
 
 function loadLocalQuizzes() {
   try {
@@ -14572,7 +15099,7 @@ async function fetchCloudQuizzesLibrary() {
       const lastSeenCloudUpdate = localStorage.getItem('rs_apps_cloud_updated_at') || '';
       const cloudActiveForInst = currentInstance === 'D'
         ? (data.activeQuizIdD || CURRENT_DEFAULT_D_QUIZ_ID)
-        : (data.activeQuizIdR || data.activeQuizId || 'trapped_invisible_invasion_ch6_8');
+        : (data.activeQuizIdR || data.activeQuizId || 'trapped_invisible_invasion_ch9_10');
       if (data.updatedAt && data.updatedAt !== lastSeenCloudUpdate) {
         localStorage.setItem('rs_apps_cloud_updated_at', data.updatedAt);
         if (cloudActiveForInst) {
