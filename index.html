@@ -38,6 +38,91 @@
     overscroll-behavior: none;
   }
 
+
+  /* ===== Student Study Hub (light notebook style, user student / instance D) ===== */
+  #studentHub { position: fixed; inset: 0; z-index: 40000; display: none; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    background: #f6f3ec; color: #1d2433; font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  #studentHub.open { display: block; }
+  #studentHub * { box-sizing: border-box; }
+  #studentHub .sh-wrap { max-width: 760px; margin: 0 auto; padding: 22px 16px 70px; }
+  #studentHub .sh-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
+  #studentHub .sh-hello { font-size: 27px; font-weight: 800; letter-spacing: -.02em; }
+  #studentHub .sh-sub { color: #6b7280; font-size: 15px; }
+  #studentHub .sh-pill { background: #fff; border: 1px solid #e6e0d4; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; white-space: nowrap; color: #1d2433; }
+  #studentHub button { font: inherit; box-shadow: none; transform: none; }
+  #studentHub .sh-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 560px) { #studentHub .sh-grid { grid-template-columns: 1fr; } }
+  #studentHub .sh-subject { background: #fff; border-radius: 22px; padding: 20px; box-shadow: 0 6px 20px rgba(29,36,51,.08);
+    border: 1px solid #e6e0d4; cursor: pointer; position: relative; overflow: hidden; text-align: left; color: #1d2433; width: 100%; }
+  #studentHub .sh-subject:active { transform: scale(.98); }
+  #studentHub .sh-icon { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; font-size: 30px; margin-bottom: 14px; }
+  #studentHub .sh-subject h2 { margin: 0 0 4px; font-size: 22px; }
+  #studentHub .sh-meta { color: #6b7280; font-size: 14px; margin-bottom: 14px; }
+  #studentHub .sh-bar { height: 8px; background: #eee8dc; border-radius: 99px; overflow: hidden; }
+  #studentHub .sh-bar > i { display: block; height: 100%; border-radius: 99px; }
+  #studentHub .sh-tag { position: absolute; top: 16px; right: 16px; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 99px; }
+  #studentHub .sh-add { border: 2px dashed #e6e0d4; border-radius: 22px; display: grid; place-items: center; color: #6b7280; min-height: 150px; }
+  #studentHub .sh-section { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: #6b7280; margin: 28px 0 10px; }
+  #studentHub .sh-continue { display: flex; gap: 14px; align-items: center; background: #1d2433; color: #fff; border-radius: 20px; padding: 16px 18px; cursor: pointer; width: 100%; text-align: left; border: 0; }
+  #studentHub .sh-continue b { display: block; }
+  #studentHub .sh-continue span { opacity: .75; font-size: 14px; }
+  #studentHub .sh-go { margin-left: auto; background: #fff; color: #1d2433; border-radius: 99px; padding: 8px 14px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+  #studentHub .sh-back { background: none; border: 0; color: #6b7280; font-size: 16px; font-weight: 700; padding: 4px 0; margin-bottom: 14px; cursor: pointer; }
+  #studentHub .sh-hero { border-radius: 24px; padding: 24px; margin-bottom: 18px; }
+  #studentHub .sh-hero h1 { margin: 8px 0 6px; font-size: 28px; letter-spacing: -.02em; color: #1d2433; background: none; -webkit-text-fill-color: currentColor; }
+  #studentHub .sh-btn { display: inline-block; border: 0; border-radius: 14px; padding: 14px 20px; font-size: 17px; font-weight: 700; cursor: pointer; color: #fff; background: #0f8b8d; }
+  #studentHub .sh-btn.ghost { background: #fff; color: #0f8b8d; border: 2px solid #0f8b8d; }
+  #studentHub .sh-list { display: grid; gap: 10px; }
+  #studentHub .sh-row { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid #e6e0d4; border-radius: 16px; padding: 14px 16px; width: 100%; text-align: left; color: #1d2433; }
+  #studentHub button.sh-row { cursor: pointer; }
+  #studentHub .sh-n { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; flex-shrink: 0; }
+  #studentHub .sh-row small { color: #6b7280; display: block; font-size: 13px; }
+  #studentHub .sh-st { margin-left: auto; font-size: 13px; font-weight: 700; white-space: nowrap; padding-left: 8px; }
+  #studentHub .sh-dim { opacity: .55; }
+  #studentHub .sh-qhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 14px; color: #6b7280; font-weight: 700; }
+  #studentHub .sh-dots { display: flex; gap: 6px; margin-bottom: 18px; }
+  #studentHub .sh-dots i { flex: 1; height: 6px; border-radius: 99px; background: #e6e0d4; }
+  #studentHub .sh-card { background: #fff; border-radius: 24px; padding: 24px; box-shadow: 0 6px 20px rgba(29,36,51,.08); border: 1px solid #e6e0d4; }
+  #studentHub .sh-card h3 { font-size: 23px; margin: 10px 0 18px; line-height: 1.3; color: #1d2433; }
+  #studentHub .sh-opt { display: block; width: 100%; text-align: left; background: #faf8f3; border: 2px solid #e6e0d4; border-radius: 16px;
+    padding: 15px 16px; font-size: 18px; margin-bottom: 10px; cursor: pointer; color: #1d2433; font-weight: 500; }
+  #studentHub .sh-opt:hover { border-color: #0f8b8d; }
+  #studentHub .sh-opt.idk { background: transparent; border-style: dashed; color: #6b7280; font-size: 16px; text-align: center; }
+  #studentHub .sh-lvl { display: inline-block; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 99px; background: #dff3f2; color: #0f8b8d; }
+  #studentHub .sh-meter { display: flex; gap: 8px; justify-content: center; margin: 18px 0; flex-wrap: wrap; }
+  #studentHub .sh-meter div { min-width: 74px; padding: 10px 8px; border-radius: 14px; background: #eee8dc; font-size: 13px; font-weight: 700; color: #6b7280; }
+  #studentHub .sh-meter div.on { background: #0f8b8d; color: #fff; }
+  #studentHub .sh-note { background: #fff8e6; border: 1px solid #f1dfb0; border-radius: 14px; padding: 12px 14px; font-size: 15px; color: #6b5317; margin-top: 18px; text-align: left; }
+  #studentHub .sh-review { text-align: left; margin-top: 18px; display: grid; gap: 8px; }
+  #studentHub .sh-review div { font-size: 14px; padding: 10px 12px; border-radius: 12px; background: #faf8f3; border: 1px solid #eee8dc; }
+  #studentHub .sh-center { text-align: center; }
+  #studentHub .sh-hidden { display: none; }
+
+  /* Light theme for the quiz screens of user student */
+  body.student-theme, html:has(body.student-theme) { background-color: #f6f3ec; color: #1d2433; }
+  body.student-theme .top-battle-header-deck { background: #f6f3ec; }
+  body.student-theme header { background: #fff; border-color: #e6e0d4; box-shadow: 0 4px 14px rgba(29,36,51,.07); color: #1d2433; }
+  body.student-theme header h1 { background: none; -webkit-text-fill-color: #1d2433; color: #1d2433; }
+  body.student-theme .avatar-card, body.student-theme .card { background: #fff; border-color: #e6e0d4; box-shadow: 0 6px 20px rgba(29,36,51,.08); color: #1d2433; }
+  body.student-theme .avatar-status-title { color: #0f8b8d; -webkit-text-fill-color: #0f8b8d; background: none; }
+  body.student-theme .avatar-status-desc, body.student-theme .sh-muted { color: #6b7280; }
+  body.student-theme .q-badge { background: #f6f3ec; color: #1d2433; border-color: #e6e0d4; }
+  body.student-theme .progress-bar-bg { background: #eee8dc; }
+  body.student-theme .question-text { color: #1d2433; }
+  body.student-theme .rubric-tag { background: #dff3f2; color: #0f8b8d; border-color: #b9e3e1; }
+  body.student-theme .option-btn { background: #faf8f3; color: #1d2433; border-color: #e6e0d4; }
+  body.student-theme .option-btn:hover:not(:disabled) { background: #f1ede3; border-color: #0f8b8d; }
+  body.student-theme .quiz-type-btn { background: #faf8f3; color: #1d2433; border-color: #e6e0d4; box-shadow: none; }
+  body.student-theme .quiz-type-btn.active { background: #0f8b8d; color: #fff; border-color: #0f8b8d; box-shadow: none; }
+  body.student-theme button.secondary { background: #eee8dc; color: #1d2433; }
+  body.student-theme select { background: #fff; color: #1d2433; border-color: #e6e0d4; }
+  body.student-theme #headerHubBtn { display: inline-block !important; background: #1d2433; color: #fff; }
+  body.student-theme #headerUserSwitchBtn { display: none; }
+  body.student-theme #headerQuizSelect, body.student-theme #headerBookSelect { background: #fff !important; color: #1d2433 !important; border-color: #e6e0d4 !important; }
+  body.student-theme .progress-segment:not(.correct):not(.partial):not(.wrong) { background-color: #e6e0d4; }
+  body.student-theme button.cyan { background-color: #0f8b8d; }
+  body.student-theme .score-badge { background: #e3f4ea; color: #1f7a45; border-color: #bfe6cf; }
+
   /* Indicador de Actualización en Esquina (Visible en Acceso Privado y Pantalla Principal) */
   .build-timestamp {
     position: fixed;
@@ -1905,9 +1990,91 @@
 <body>
 
 <!-- Etiqueta Global de Verificación de Despliegue (visible en Acceso Privado y Pantalla Principal) -->
-<div class="build-timestamp">Updated: 07:39 PM - 12/14/2026</div>
+<div class="build-timestamp">Updated: 12:58 PM - 12/17/2026</div>
 
 <!-- Pantalla de Usuario y Contraseña (Acceso Privado: R / D) con soporte completo para tecla Enter -->
+
+<!-- Student Study Hub (user student) -->
+<div id="studentHub" aria-label="Study Hub">
+  <div class="sh-wrap">
+    <section id="shHome">
+      <div class="sh-top">
+        <div>
+          <div class="sh-hello">Hi, student 👋</div>
+          <div class="sh-sub">What do you want to learn today?</div>
+        </div>
+        <button class="sh-pill" onclick="switchUserPrompt()">👤 Switch user</button>
+      </div>
+      <div id="shContinue"></div>
+      <div class="sh-section">Subjects</div>
+      <div class="sh-grid">
+        <button class="sh-subject" onclick="shShow('shHistory')">
+          <div class="sh-icon" style="background:#fbeedd">📜</div>
+          <h2>History</h2>
+          <div class="sh-meta" id="shHistoryMeta"></div>
+          <div class="sh-bar"><i style="width:100%;background:#c2702a"></i></div>
+        </button>
+        <button class="sh-subject" onclick="shShow('shPhysics')">
+          <span class="sh-tag" id="shPhysicsTag" style="background:#dff3f2;color:#0f8b8d">NEW</span>
+          <div class="sh-icon" style="background:#dff3f2">⚛️</div>
+          <h2>Physics</h2>
+          <div class="sh-meta" id="shPhysicsMeta">Start with a short level check</div>
+          <div class="sh-bar"><i id="shPhysicsBar" style="width:0%;background:#0f8b8d"></i></div>
+        </button>
+        <div class="sh-add">＋ More subjects soon</div>
+      </div>
+    </section>
+
+    <section id="shHistory" class="sh-hidden">
+      <button class="sh-back" onclick="shShow('shHome')">‹ Subjects</button>
+      <div class="sh-hero" style="background:#fbeedd">
+        <span class="sh-lvl" style="background:#fff;color:#c2702a">📜 HISTORY</span>
+        <h1>U.S. History</h1>
+        <div class="sh-sub">Each set: Multiple Choice (5 Qs), then Fill in the Blank (5 Qs). Read Material and Review Missed are inside.</div>
+      </div>
+      <div class="sh-list" id="shHistoryList"></div>
+    </section>
+
+    <section id="shPhysics" class="sh-hidden">
+      <button class="sh-back" onclick="shShow('shHome')">‹ Subjects</button>
+      <div class="sh-hero" style="background:#dff3f2">
+        <span class="sh-lvl" style="background:#fff">⚛️ PHYSICS</span>
+        <h1 id="shPhysTitle">Let's find your level</h1>
+        <div class="sh-sub" id="shPhysDesc"></div>
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap" id="shPhysActions"></div>
+      </div>
+      <div class="sh-section">Your Physics path</div>
+      <div class="sh-list" id="shPathList"></div>
+    </section>
+
+    <section id="shTest" class="sh-hidden">
+      <button class="sh-back" onclick="shExitTest()">‹ Exit level check</button>
+      <div class="sh-qhead"><span id="shQLevel"></span><span id="shQCount"></span></div>
+      <div class="sh-dots" id="shDots"></div>
+      <div class="sh-card">
+        <span class="sh-lvl" id="shQTopic"></span>
+        <h3 id="shQText"></h3>
+        <div id="shOpts"></div>
+      </div>
+    </section>
+
+    <section id="shResult" class="sh-hidden">
+      <div class="sh-card sh-center">
+        <div style="font-size:48px">🎯</div>
+        <h3 id="shRTitle" style="margin-bottom:6px"></h3>
+        <div class="sh-sub" id="shRDesc"></div>
+        <div class="sh-meter" id="shMeter"></div>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <button class="sh-btn" onclick="shShow('shPhysics')">See my path</button>
+          <button class="sh-btn ghost" onclick="shSharePlacement()">📤 Share results</button>
+        </div>
+        <div class="sh-note" id="shRGaps"></div>
+        <div class="sh-review" id="shRReview"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
 <div id="authOverlay" class="auth-overlay" onclick="handleAuthOverlayClick(event)">
   <div class="auth-card">
     <button type="button" id="authCloseXBtn" class="auth-close-x" onclick="closeSwitchUserPrompt()" title="Cerrar">✕</button>
@@ -1949,7 +2116,7 @@
       </div>
     </form>
     <div style="font-size: 10px; color: #64748b; font-family: monospace; margin-top: 2px;">
-      Updated: 07:39 PM - 12/14/2026
+      Updated: 12:58 PM - 12/17/2026
     </div>
   </div>
 </div>
@@ -2368,6 +2535,7 @@
       <!-- Barra de Botones para cada Tipo de Quiz -->
       <div id="quizTypeButtonsBar" class="quiz-type-bar"></div>
       <div class="controls-bar">
+        <button id="headerHubBtn" style="display:none" onclick="showStudentHub()" title="Back to subjects">‹ Subjects</button>
         <button class="secondary" id="headerUserSwitchBtn" onclick="switchUserPrompt()" title="Cambiar de usuario">👤 User: R (Switch)</button>
         <button class="secondary" id="adminInstanceToggleBtn" onclick="toggleAdminTargetInstance()" style="display: none; background: #1e293b; border: 1px solid #38bdf8; color: #38bdf8;" title="Cambiar vista entre R y D">🔀 Vista: R (Cambiar a D)</button>
         <button class="cyan" id="togglePdfViewBtn" onclick="toggleReaderView()">📖 Read Material (Text/HTML)</button>
@@ -2648,8 +2816,8 @@
   </div>
 </main>
 
-<script id="audioDataScript" src="audio-data.js?v=1797295143621"></script>
-<script id="audioDataEsScript" src="audio-data-es.js?v=1797295143621"></script>
+<script id="audioDataScript" src="audio-data.js?v=1797530285669"></script>
+<script id="audioDataEsScript" src="audio-data-es.js?v=1797530285669"></script>
 <script>
 // Autenticación Acceso Privado: R (Baerga), student (study) y admin (Santana) con soporte para Enter
 let currentInstance = 'R'; // 'R' or 'D' (where 'D' represents the 'student' instance)
@@ -2734,6 +2902,7 @@ function verifyPasswordAndUnlock() {
     if (err) err.style.display = 'none';
     playCorrectSound();
     switchAppInstance(targetInst);
+    if (targetInst === 'D') showStudentHub();
   } else {
     if (err) err.style.display = 'block';
     playWrongSound();
@@ -2821,6 +2990,7 @@ function updateInstanceUI() {
   const statusDesc = document.getElementById('bartStatusDesc');
   const avatarContainer = document.getElementById('bartAvatarContainer');
   const resultsVictoryEl = document.getElementById('resultsVictoryScene');
+  document.body.classList.toggle('student-theme', currentInstance === 'D');
   if (currentInstance === 'D') {
     if (avatarContainer) avatarContainer.style.display = 'none';
     if (resultsVictoryEl) resultsVictoryEl.style.display = 'none';
@@ -2831,6 +3001,277 @@ function updateInstanceUI() {
     if (statusTitle) statusTitle.textContent = "🚀 Learning Site — Reading Mission";
     if (statusDesc) statusDesc.textContent = "Solve story challenge (4 pts) & decrypt keyword (1 pt) for 5 pts each!";
   }
+}
+
+
+// ===== Student Study Hub: subjects + Physics level check (user student / instance D) =====
+const SH_PLACEMENT_KEY = 'rs_student_physics_placement_v1';
+const SH_LEVELS = [
+  'Level 1 · Everyday physics',
+  'Level 2 · Middle school',
+  'Level 3 · High school basics',
+  'Level 4 · Advanced high school'
+];
+// [topic, question, options (first is correct), explanation]
+const SH_PHYSICS_PLACEMENT = [
+  [
+    ['Measuring', 'Which unit is used to measure length?', ['Meter', 'Kilogram', 'Second', 'Liter'], 'Meters measure length; kilograms measure mass, seconds measure time and liters measure volume.'],
+    ['Gravity', 'Why does a ball fall to the ground when you drop it?', ['Gravity pulls it toward the Earth', 'The air pushes it down', 'It is heavier than the wind', 'Magnets in the ground pull it'], 'Gravity pulls objects toward the Earth.'],
+    ['Matter', 'Ice melting into water is a change from…', ['Solid to liquid', 'Liquid to gas', 'Gas to solid', 'Liquid to solid'], 'Ice is a solid and water is a liquid.'],
+    ['Speed', 'A car travels 60 miles in 1 hour. What is its speed?', ['60 miles per hour', '1 mile per hour', '30 miles per hour', '120 miles per hour'], 'Speed = distance ÷ time = 60 miles ÷ 1 hour.'],
+    ['Forces', 'Why is it harder to slide a box on a rough carpet than on ice?', ['Friction', 'Gravity', 'Magnetism', 'Sound'], 'Rough surfaces create more friction, a force that resists sliding.']
+  ],
+  [
+    ['Speed', 'You walk 100 meters in 50 seconds. What is your speed?', ['2 m/s', '50 m/s', '150 m/s', '0.5 m/s'], 'Speed = 100 m ÷ 50 s = 2 m/s.'],
+    ["Newton's laws", 'When you jump off a small boat, the boat moves backward. This shows that…', ['Every action has an equal and opposite reaction', 'Objects at rest always stay at rest', 'Heavy objects fall faster', 'Energy is destroyed'], "Newton's third law: you push the boat back, the boat pushes you forward."],
+    ['Mass and weight', 'An astronaut travels to the Moon. What happens to their mass?', ['It stays the same', 'It becomes zero', 'It gets bigger', 'It gets 6 times smaller'], 'Mass is the amount of matter, so it does not change. Weight is what gets smaller on the Moon.'],
+    ['Energy', 'A ball held high above the ground has mostly…', ['Potential energy', 'Sound energy', 'Chemical energy', 'No energy at all'], 'Height gives stored (potential) energy.'],
+    ['Waves', 'Why do we see lightning before we hear thunder?', ['Light travels faster than sound', 'Sound travels faster than light', 'Thunder happens much later', 'Our eyes work faster than our ears'], 'Light is about a million times faster than sound.']
+  ],
+  [
+    ['F = m·a', 'A 2 kg cart is pushed with a net force of 10 N. What is its acceleration?', ['5 m/s²', '20 m/s²', '12 m/s²', '0.2 m/s²'], 'a = F ÷ m = 10 N ÷ 2 kg = 5 m/s².'],
+    ['Acceleration', 'A bike goes from 0 to 12 m/s in 4 seconds. What is its acceleration?', ['3 m/s²', '48 m/s²', '8 m/s²', '16 m/s²'], 'a = change in speed ÷ time = 12 ÷ 4 = 3 m/s².'],
+    ['Weight', 'What is the weight of a 10 kg object on Earth? (use g = 10 m/s²)', ['100 N', '10 N', '1 N', '10 kg'], 'Weight = m · g = 10 kg × 10 m/s² = 100 N.'],
+    ['Momentum', 'What is the momentum of a 3 kg ball moving at 4 m/s?', ['12 kg·m/s', '7 kg·m/s', '0.75 kg·m/s', '48 kg·m/s'], 'p = m · v = 3 × 4 = 12 kg·m/s.'],
+    ["Ohm's law", 'A 6 V battery is connected to a 3 Ω resistor. What is the current?', ['2 A', '18 A', '9 A', '0.5 A'], 'I = V ÷ R = 6 ÷ 3 = 2 A.']
+  ],
+  [
+    ['Kinetic energy', 'If a car doubles its speed, its kinetic energy becomes…', ['4 times bigger', '2 times bigger', 'The same', 'Half as big'], 'KE = ½ m v², so doubling v multiplies KE by 2² = 4.'],
+    ['Free fall', 'A rock is dropped from rest. Ignoring air, how fast is it falling after 3 seconds? (g = 10 m/s²)', ['30 m/s', '10 m/s', '45 m/s', '90 m/s'], 'v = g · t = 10 × 3 = 30 m/s.'],
+    ['Projectiles', 'One ball is thrown sideways off a cliff and another is dropped at the same moment from the same height. Ignoring air, which lands first?', ['They land at the same time', 'The thrown ball', 'The dropped ball', 'It depends on their mass'], 'Sideways motion does not change how fast a ball falls; both fall with the same g.'],
+    ['Energy conservation', 'A 2 kg ball is dropped from 5 m. Ignoring air, how fast is it going just before it hits the ground? (g = 10 m/s²)', ['10 m/s', '5 m/s', '50 m/s', '100 m/s'], 'm·g·h = ½·m·v² → 100 J = ½ × 2 × v² → v = 10 m/s.'],
+    ['Wave equation', 'A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed?', ['10 m/s', '2.5 m/s', '7 m/s', '0.4 m/s'], 'v = f · λ = 5 × 2 = 10 m/s.']
+  ]
+];
+const SH_PHYSICS_UNITS = [
+  ['What is physics? Measuring things', 'Units, length, mass, time', 1],
+  ['Motion and speed', 'Distance, time, speed', 1],
+  ['Forces and gravity', 'Push, pull, friction, weight', 1],
+  ['Energy', 'Forms of energy and how it changes', 1],
+  ['Matter and heat', 'Solids, liquids, gases, temperature', 1],
+  ["Newton's laws", 'Inertia, action and reaction', 2],
+  ['Mass, weight and density', 'What changes on the Moon and what does not', 2],
+  ['Waves: sound and light', 'Echoes, reflection, colors', 2],
+  ['Electricity and magnets', 'Circuits, current, magnetic fields', 2],
+  ['Forces with numbers', 'F = m·a, weight = m·g', 3],
+  ['Acceleration and graphs', 'Speed-time graphs', 3],
+  ["Momentum and Ohm's law", 'p = m·v, V = I·R', 3],
+  ['Free fall and projectiles', 'Falling objects, throws', 4],
+  ['Energy conservation', 'KE = ½mv², PE = mgh', 4],
+  ['The wave equation', 'v = f·λ', 4]
+];
+let shTest = null;
+let shLastHubInstance = null;
+function shRefreshOpenHub() {
+  const hub = document.getElementById('studentHub');
+  if (!hub || !hub.classList.contains('open')) return;
+  const home = document.getElementById('shHome');
+  const hist = document.getElementById('shHistory');
+  if (home && !home.classList.contains('sh-hidden')) shRenderHome();
+  if (hist && !hist.classList.contains('sh-hidden')) shRenderHistory();
+}
+window.studentHubTestActive = false;
+
+function shLoadPlacement() {
+  try { return JSON.parse(localStorage.getItem(SH_PLACEMENT_KEY) || 'null'); } catch (e) { return null; }
+}
+function shEsc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function shGetHistorySets() {
+  const sets = [];
+  const seen = {};
+  (typeof getAllQuizzes === 'function' ? getAllQuizzes() : []).forEach(q => {
+    if (!q || q.instance !== 'D') return;
+    const key = getDQuizSetKey(q);
+    if (!seen[key]) { seen[key] = { key, mc: null, fib: null, title: '' }; sets.push(seen[key]); }
+    const isFib = q.quizMode === 'fib' || /_fib/.test(q.id);
+    if (isFib) seen[key].fib = q; else seen[key].mc = q;
+    const t = String(q.title || '').replace(/\s*[—-]\s*(Multiple Choice|Fill in the Blank).*$/i, '').trim();
+    if (!seen[key].title || !isFib) seen[key].title = t || seen[key].title;
+  });
+  return sets;
+}
+function shRenderHome() {
+  const sets = shGetHistorySets();
+  const meta = document.getElementById('shHistoryMeta');
+  if (meta) meta.textContent = `${sets.length} quiz set${sets.length === 1 ? '' : 's'} · Multiple Choice + Fill in the Blank`;
+  const cont = document.getElementById('shContinue');
+  if (cont) {
+    let lastId = '';
+    try { lastId = localStorage.getItem('rs_apps_active_quiz_id_D') || ''; } catch (e) {}
+    const set = sets.find(s => (s.mc && s.mc.id === lastId) || (s.fib && s.fib.id === lastId)) || sets[0];
+    cont.innerHTML = set ? `<button class="sh-continue" onclick="shOpenQuiz('${shEsc(lastId && ((set.mc && set.mc.id === lastId) || (set.fib && set.fib.id === lastId)) ? lastId : (set.mc || set.fib).id)}')">
+      <div style="font-size:26px">📜</div><div><b>Continue: ${shEsc(set.title)}</b><span>History</span></div><div class="sh-go">Resume</div></button>` : '';
+  }
+  const p = shLoadPlacement();
+  const tag = document.getElementById('shPhysicsTag');
+  const pm = document.getElementById('shPhysicsMeta');
+  const bar = document.getElementById('shPhysicsBar');
+  if (p) {
+    if (tag) { tag.textContent = `LEVEL ${p.level}`; }
+    if (pm) pm.textContent = `Level check done · start at Level ${p.level}`;
+    if (bar) bar.style.width = `${Math.round(((p.level - 1) / SH_LEVELS.length) * 100)}%`;
+  } else {
+    if (tag) tag.textContent = 'NEW';
+    if (pm) pm.textContent = 'Start with a short level check';
+    if (bar) bar.style.width = '0%';
+  }
+}
+function shRenderHistory() {
+  const list = document.getElementById('shHistoryList');
+  if (!list) return;
+  list.innerHTML = shGetHistorySets().map((s, i) => `
+    <div class="sh-row"><div class="sh-n" style="background:#fbeedd;color:#c2702a">${i + 1}</div>
+      <div style="flex:1;min-width:0"><b>${shEsc(s.title)}</b><small>${s.mc ? (s.mc.questions || []).length + ' multiple choice' : ''}${s.mc && s.fib ? ' · ' : ''}${s.fib ? (s.fib.questions || []).length + ' fill in the blank' : ''}</small></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+        ${s.mc ? `<button class="sh-btn" style="background:#c2702a;padding:10px 14px;font-size:15px" onclick="shOpenQuiz('${shEsc(s.mc.id)}')">Start</button>` : ''}
+        ${s.fib ? `<button class="sh-btn ghost" style="color:#c2702a;border-color:#c2702a;padding:8px 12px;font-size:15px" onclick="shOpenQuiz('${shEsc(s.fib.id)}')">Fill in</button>` : ''}
+      </div></div>`).join('');
+}
+function shRenderPhysics() {
+  const p = shLoadPlacement();
+  const title = document.getElementById('shPhysTitle');
+  const desc = document.getElementById('shPhysDesc');
+  const actions = document.getElementById('shPhysActions');
+  if (p) {
+    title.textContent = `You start at Level ${p.level}`;
+    desc.textContent = `${SH_LEVELS[p.level - 1].split('· ')[1]}. Level check done on ${p.date}. Quizzes for your level are being prepared and will get harder or easier depending on how you do.`;
+    actions.innerHTML = `<button class="sh-btn" onclick="shShow('shResult')">My results</button><button class="sh-btn ghost" onclick="shStartTest()">Retake level check</button>`;
+  } else {
+    title.textContent = "Let's find your level";
+    desc.textContent = 'Up to 4 short rounds of 5 questions, from very easy to hard. You go up a round when you get at least 4 of 5 right, and it stops when the questions get too hard. There is no grade: it only decides where you start. If you are not sure, tap "I don\'t know yet" instead of guessing.';
+    actions.innerHTML = `<button class="sh-btn" onclick="shStartTest()">Start level check</button>`;
+  }
+  document.getElementById('shPathList').innerHTML = SH_PHYSICS_UNITS.map((u, i) => {
+    const firstOfLevel = SH_PHYSICS_UNITS.findIndex(x => x[2] === u[2]) === i;
+    let st = '🔒', dim = true;
+    if (p) {
+      if (u[2] < p.level) { st = '✓ Passed'; dim = true; }
+      else if (u[2] === p.level) { st = firstOfLevel ? '▶ Start here · soon' : 'Soon'; dim = false; }
+    }
+    return `<div class="sh-row ${dim ? 'sh-dim' : ''}"><div class="sh-n" style="background:#dff3f2;color:#0f8b8d">${i + 1}</div>
+      <div><b>${shEsc(u[0])}</b><small>${shEsc(u[1])} · Level ${u[2]}</small></div>
+      <div class="sh-st" style="color:#0f8b8d">${st}</div></div>`;
+  }).join('');
+}
+function shShow(id) {
+  ['shHome', 'shHistory', 'shPhysics', 'shTest', 'shResult'].forEach(s => {
+    const el = document.getElementById(s);
+    if (el) el.classList.toggle('sh-hidden', s !== id);
+  });
+  if (id === 'shHome') shRenderHome();
+  if (id === 'shHistory') shRenderHistory();
+  if (id === 'shPhysics') shRenderPhysics();
+  if (id === 'shResult') shRenderResult();
+  const hub = document.getElementById('studentHub');
+  if (hub) hub.scrollTop = 0;
+}
+function showStudentHub() {
+  const hub = document.getElementById('studentHub');
+  if (!hub) return;
+  try { if (typeof stopGradeSong === 'function') stopGradeSong(false); } catch (e) {}
+  hub.classList.add('open');
+  shShow('shHome');
+}
+function hideStudentHub() {
+  const hub = document.getElementById('studentHub');
+  if (hub) hub.classList.remove('open');
+  window.studentHubTestActive = false;
+}
+function shOpenQuiz(id) {
+  hideStudentHub();
+  if (typeof activateQuizById === 'function') activateQuizById(id, true);
+}
+function shShuffle(a) {
+  const r = a.slice();
+  for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; }
+  return r;
+}
+function shStartTest() {
+  shTest = { level: 0, idx: 0, right: 0, levelScores: [], answers: [] };
+  window.studentHubTestActive = true;
+  shShow('shTest');
+  shRenderQuestion();
+}
+function shExitTest() {
+  if (shTest && shTest.answers.length && !confirm('Exit the level check? Your answers so far will not be saved.')) return;
+  shTest = null;
+  window.studentHubTestActive = false;
+  shShow('shPhysics');
+}
+function shRenderQuestion() {
+  const [topic, text, opts] = SH_PHYSICS_PLACEMENT[shTest.level][shTest.idx];
+  document.getElementById('shQLevel').textContent = SH_LEVELS[shTest.level];
+  document.getElementById('shQCount').textContent = `Question ${shTest.idx + 1} of 5`;
+  document.getElementById('shDots').innerHTML = [0, 1, 2, 3, 4].map(i =>
+    `<i style="background:${i < shTest.idx ? '#0f8b8d' : (i === shTest.idx ? '#9fd3d2' : '#e6e0d4')}"></i>`).join('');
+  document.getElementById('shQTopic').textContent = topic;
+  document.getElementById('shQText').textContent = text;
+  document.getElementById('shOpts').innerHTML = shShuffle(opts.map((o, i) => i))
+    .map(i => `<button class="sh-opt" onclick="shAnswer(${i})">${shEsc(opts[i])}</button>`).join('')
+    + `<button class="sh-opt idk" onclick="shAnswer(-1)">I don't know yet</button>`;
+  try { if (typeof playSnapSound === 'function') playSnapSound(); } catch (e) {}
+}
+function shAnswer(choice) {
+  if (!shTest) return;
+  const [topic, text, opts] = SH_PHYSICS_PLACEMENT[shTest.level][shTest.idx];
+  const ok = choice === 0;
+  if (ok) shTest.right++;
+  shTest.answers.push({ level: shTest.level + 1, topic, q: text, chosen: choice < 0 ? "I don't know yet" : opts[choice], correct: ok });
+  shTest.idx++;
+  if (shTest.idx < 5) return shRenderQuestion();
+  shTest.levelScores.push(shTest.right);
+  const passed = shTest.right >= 4;
+  if (passed && shTest.level < SH_PHYSICS_PLACEMENT.length - 1) {
+    shTest.level++; shTest.idx = 0; shTest.right = 0;
+    return shRenderQuestion();
+  }
+  const level = passed ? SH_PHYSICS_PLACEMENT.length : shTest.level + 1;
+  const d = new Date();
+  const result = {
+    level, allPassed: passed,
+    date: `${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}/${d.getFullYear()}`,
+    levelScores: shTest.levelScores, answers: shTest.answers
+  };
+  try { localStorage.setItem(SH_PLACEMENT_KEY, JSON.stringify(result)); } catch (e) {}
+  shTest = null;
+  window.studentHubTestActive = false;
+  try { if (typeof playCorrectSound === 'function') playCorrectSound(); } catch (e) {}
+  shShow('shResult');
+}
+function shRenderResult() {
+  const p = shLoadPlacement();
+  if (!p) return;
+  document.getElementById('shRTitle').textContent = p.allPassed ? 'Amazing! You passed every round' : `You start at Level ${p.level}`;
+  document.getElementById('shRDesc').textContent = p.allPassed
+    ? 'You start at Level 4 with harder challenges.'
+    : `${SH_LEVELS[p.level - 1].split('· ')[1]}. The levels below are marked as passed.`;
+  document.getElementById('shMeter').innerHTML = SH_LEVELS.map((l, i) => {
+    const sc = p.levelScores[i];
+    return `<div class="${i < p.level ? 'on' : ''}">Level ${i + 1}<br>${sc === undefined ? '—' : sc + '/5'}</div>`;
+  }).join('');
+  const gaps = [...new Set(p.answers.filter(a => !a.correct).map(a => a.topic))];
+  document.getElementById('shRGaps').textContent = gaps.length ? 'To review: ' + gaps.join(', ') : 'No gaps found, great job!';
+  document.getElementById('shRReview').innerHTML = p.answers.map(a =>
+    `<div>${a.correct ? '✅' : '❌'} <b>L${a.level} · ${shEsc(a.topic)}:</b> ${shEsc(a.q)}<br><span style="color:#6b7280">Answer: ${shEsc(a.chosen)}</span></div>`).join('');
+}
+function shPlacementText() {
+  const p = shLoadPlacement();
+  if (!p) return '';
+  const lines = [`Physics level check (student) — ${p.date}`, `Start level: ${p.level}${p.allPassed ? ' (passed all rounds)' : ''}`,
+    'Scores: ' + p.levelScores.map((s, i) => `L${i + 1} ${s}/5`).join(', ')];
+  p.answers.forEach(a => lines.push(`${a.correct ? 'OK ' : 'X  '} L${a.level} ${a.topic}: ${a.chosen}`));
+  return lines.join('\n');
+}
+async function shSharePlacement() {
+  const text = shPlacementText();
+  if (!text) return;
+  try {
+    if (navigator.share) { await navigator.share({ title: 'Physics level check', text }); return; }
+  } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); alert('Results copied. Paste them in a message.'); }
+  catch (e) { prompt('Copy the results:', text); }
 }
 
 function switchAppInstance(newInst) {
@@ -2854,6 +3295,12 @@ function switchAppInstance(newInst) {
   if (found) {
     activateQuizById(found.id, false);
   }
+  if (currentInstance === 'D' && isUserAuthenticated) {
+    // Open the hub only when entering the student instance, not on background library refreshes
+    if (shLastHubInstance !== 'D') showStudentHub();
+    else shRefreshOpenHub();
+  } else hideStudentHub();
+  shLastHubInstance = isUserAuthenticated ? currentInstance : null;
 }
 
 function handleAuthSubmit(e) {
@@ -16401,7 +16848,7 @@ async function checkForLiveAppUpdate(forceImmediate = false) {
     );
     const isFinalBattleBusy = Boolean(document.getElementById('finalBattleOverlay') ||
       (typeof finalBattleCountdownTimer !== 'undefined' && finalBattleCountdownTimer));
-    if (isStudioOpen || isAudioBusy || isFinalBattleBusy) {
+    if (isStudioOpen || isAudioBusy || isFinalBattleBusy || window.studentHubTestActive) {
       setTimeout(() => checkForLiveAppUpdate(true), 6000);
       return;
     }
